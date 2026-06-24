@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#008080">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Статистика '98 — тренажёр</title>
+<!--
+  Шрифт "Pixelify Sans" (Stefie Justprince), лицензия SIL Open Font License 1.1
+  https://fonts.google.com/specimen/Pixelify+Sans
+  Подмножество (латиница + кириллица + символы) встроено, чтобы русский текст
+  выглядел пиксельным и одинаковым на Windows / Android / iOS.
+-->
+<style>
+  @font-face{
+    font-family:'StatPix';
+    src:url(data:font/woff2;base64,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) format('woff2');
+    font-weight:normal; font-style:normal; font-display:swap;
+  }
+  @font-face{
+    font-family:'StatPix';
+    src:url(data:font/woff2;base64,d09GMgABAAAAACYkABAAAAAAfagAACXCAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGoEKG6wcHIlUBmA/U1RBVCoAhkoRCAqBnXj7RAE2AiQDimQLhTYABCAFiwYHIAwHG6RoFeOYBTgPEOUerdvIQLBxAPHsnyWKsk36/OD/LwlUDtfydHCFS+IQGl2dalJNupLqREllo10nIKtwJzG7Itcg/SvX9QCW57uW2/orY/FXMuFtmzewMC+12uP2J0DCpIu7+PySy9g+QZl9Ct/F6BEa+ySX55/Gej33zexykjKrr6OK7IBBthZIk/AoEV01IM8Rbdrs3h3cHXBxYngtQojTkBIxakhDQ6wkfYkSp03FREnrqUtM0pUjOJK07w9DHS4BXXQLiTfkuwesysxLOn05CzwSMqedyUl3Xn0F0jnwkWHpJLZtyKBZw4Q+TlDeP8l0bjqmz2l8TWlf8tfu3DY/R3/HGIQKG7i5T5uQCoTFGIQhaAxBoVAKgbCWtKstVRdhvhzm/IhwOEqrc6Y1y5RtSP5nNxLk7UKqvzdmewhycDQ3JJWPmwMRkoil+f1cE4lEJAHv44Gpjo9oRMflcblc/lwOhx+Hc2WqlW5rtAeexwrnHOoOdXrn8jM2c0n4QbI7vYvZnuZwYURJ4BIi5QmZOoKUg3AG9mFIvbOWfOepN85FF74xLvTpZx8E+Qd5/v6/s2+2mWVVsFscGMXPzO5gJErRvqR3OvmdbXVsboRi68tLOGl/P6sDoVEaa9AGB89jJ3JzIHs20XO70tJ8WkYfFq8tGVjFJlMT9/7J2YsHpKmq62bwCX31LbOSUbu9xzUUhaNhGA7zorKEIDjH7lfvaz97Z/G9tGYQ9jwsnXMLWCZfud0IjAO2ArfDeBAhhJMFyVYP6aEvHHPMiFhjRXDHE0BFJUKEOJhcD4KE8oDxliyUJKj6V1lzdFBF78bAes9I4nNqhYCllpLho481ZgF37UXdq4FDAsbAQOBrLnMOebdF8K4wHO4QwXg7HLBSGsaum0PGIIHDxwkaE0fQYenatXsNWAO+rzasXM6b7/87axC81hxtWdvQg3p1/0xdmaqnA6ZPYskZx9fP/5v1mc1bWdPDPR6YXZp9pf3m/30io+YH5q8X4sWwZdTy2Mq6yl2D4MNV49p9deIYg3CZ/ve6IzskGcJgCQiJePEhFkhCSkZOKUgItTAa0WLE0oqjkyJVmnQdGZmYWXSSySZHrjz5ipUoVc6hRq06TvVcGjz2xDPPvfByAQucZNFYbBVdxGbaJKeoKWqLusJZ1BckGXAZ6kqMwHuQ+QTQ5FNDUu2lNKgkehBjiQ0QkDBIxMCBF3iDD4nfoD6wQ5JJRRzISRkU5CAYQii0t1ddaVREMUYcxFV0bclMKZ5SldIA6ZQBMFDHlZUb+zEFS2LrIyfkZnlRyU/soCJQsVIJQymVBTvMLjdqu+o6nAH1aVfx7B5f1uWmPRZEIA2jaz2tTICoTU1KAm0ZG97nj9WKMavhtDPUM5/oI6aFVJhKW51SqwAeE8JwkI4hmVOEHaRRuktnFAboCCayBORALuRBPtl7UBQXh2IqDSoLKAcH1PTXuiRsiDsY08RYEFnSIs4C+WB3UKYx7EY6tkfrqytvRshUW78lZ1d9gsnQRDKjIJOd57Aug/ttEAwAssMR5pQx7CgYYjAzvH4fbejkZh6QMbTTOQxtIpDKaaIAYkNkUB45GCumhIToSUyDWAUBcQHeoIQQUEshEQ0DAw/GjK0mSzCJaWkldoWK0rMIB61BRlEUDHLxK4Uk/Oip2AWRA+zYPGrEqRaX0pUy2FdvTsTgq+KlTMhYOeXJHhgY0CUfBMZlEKUDYoEgIemaEYcgwh+UOiANDIuyeAFdnXBbP9R680oCexFbUKemtphglj5S1I8va6SQbQVyKBe7azpqhyIYJoY/0FRYK61t00Gy7yyISNlSgwmFOlHcYIE1MHwhQGrXC1oeCxk6GxdgNKZgNAzqGAJ3Y5x8eSSDzZQ0NKGJ3UTHIZrxCkbfPvzBkwPO/PoKgiuuoQcebKAJvyAg4uiKqiyyKSkXaQrCaDVMC8h0nCkTykBES3NO+/D2vt+zM1BTOKVK44bxOVhYmNBhUG5nIoaxLV7IkeTLFTXaWJhpbASg4NjIJjvQRB1WTAupGLYUjYOg3gQOiEsHlFHInB/2fCvaAAgC7cezUNOoRQn2wqGiFBiBsDeicU3D0L8kYOGsK4x5pkEmZ0EHY5haDwIoDUZ2e9zsyjyqL7d5o+LEajF5LyfooksWajp17UKgUIAJgK9MrKuqGcgW6JICIcJGPxvN/8cgZahaYRKLkSCDsQK1+Vy0HNZBmNSIgh9Eyju7tglShcvJpBR1z2OnoClIP5VrrYY/4qsQSHD9m84hJXaxdbFVeI48UWcMB61R0HqYU2iMlcX2DDK4WGGPNVKye/FvDU4oEqoSUeQNx+F02G7SFtzQp9IyTNr+hQug8fpimW0qUlJLAIwECvPbuNOT1pOPshPcKxDDefzdJAyMKlrcxHzUu3xDkZGbi5vnlQH10r0tZ/rZNnWM7rzraNn5r+am/vmUuGLiPKm4KInYShtHKJuy0X2jAwFHrzwrLR4PJU07DU+qUIYTvQfBBdybJD+I7jOKy/Wx/iWG7lOJNfd5ub4ZJMqHNE9MAxF3TPgq4rFt9AqeAmESXqS8yTCUsBCYGiGMDw1WDJYuYtWHb64g0ZE/I8RExIxkiZ+dkmxAyREgNzxzRYoBKRGoFKecGwdKLYqTHxesAeMxvmcIzzFe4Ht5w2PuIJhol8+ASQgnxUQAi4dw6Cen/ULgKYkLBC8kbwSfkNjiDWzQQ1CaPELmEoKAFhwSYQmhQFMTCuNGQyCGgG6mxEvCl4ySEox2o84M7gz4prTVAcIcDHjgIcLKrEhWROSX4K0se8yUAv9A/oMUwYpDwa6nMpykMfLjec33UaEaDzyzSRDGDbYEDMIUC4xghMdnwix6MUgkMDREyBsSIflzyBgj60cBnpkIWWQxylaPEoPb/pbILHSVc8ZVs4cRz/Je45SPvm+NT0IY/ZsKQdGrLHFjZpbMknRpI7u3ZKvGkTn3IFTkGP1BBDZWIs2uFLN4X05eEVExYRZGMkS/lTJQ2FQFrfH8J0n1GXCcH8ct5HjXk2sI+3EjippKPIKa1Jx9dadkV6GFN+j++QzWs/n4DeH+icsW1mSRz0SygiWrT5L5VQI3+1DRZ8SOp+oVvKLfvjMUhqWNsxTM79YsF3bc8yRpOhrPdHxaTIWvlLqTdemInysLGyP+JKxgECJBuI0H6c22rpoT/LkiekQ9p8/p67wy1yUcXjhuNYfgPzGWl23Vh6ZOlnf64T9+1LZvbO7u9+/8GvG3bn2hvwQoICu7Fx2MnGqw02MPsAE4noCpA/PaHBE3E0vM5JUKeAlidWoBiUp+qrMsW3KCvpPX8qgqa1vdqO+EkFBDQNAwTzz99NdPZ/3nD+FBlHTM7PNDhK6+kICEStBE+W6Pl8zAyCoX9skf2Gd/YV80YV8HUL4NAfZ9GLAfIwD7ORKwX6MA+z0e4PjFH4a5vATZLp5YPO4QFii5PIm1RABbaWGgRtWnitnYIChmFARAICSQ5SbQIGbfqIPgR7bBdWaxsB/F6a1P3JH5EOWCkyxAAYp4NdMB6m4eMdTkHxwwO1UKMSQBz4p44/Gv4j9wPGuPfI1X8eITpMhPvDuKu3gGdmVILE8BVN4hIvbCm2PqiVepxxr5ESLzepHKy5z3jfZbSTQfFllKfKxQGjxaLz/13I9pVnNEpHarAzbvxhAdATwTErlix5H6yEp2T57KIfGrToEf++3Wjffyy5KJQbCPAQSRwxQo44dEj3k2z9MXVr72l9KElqm54js97onwAPc6pnP1gLm3d6AP5BIqDiWrY+1DAdmnxgD3LS8874ny08V93gW/DJxA/h9oviRwiGK/YmLW/y9AezhKYALIu7UP2AcBKWUAsFKwB3zHFWXdEQAFAdKX/HIMWoMhGuvJpgWOlTzUbo/hdAZYbp2mFoIklrYtbV871I62k50ihaS0x/e0bun23rVP3sdb4a+QKlSKlophSrHKU9VO1a7qbAL2ESHeIitt4Ets/kARySc5UtHb9PSe2Qv7pH28FH4KyTeJQaJj7HEky/z/8b/5v9Z/3n92dNH2TwCs//e3MP3RU8Nm/gRcP7m+cHVzyR4GP/jz4AMAYQAu1jiAWl38OeWhzMqSHAL5GdNYVgoX//FrM0BmiEMh8UnrdEhYQiOLPN6JD4sCwiBxBEiIUpKY5LhHDWGwhDhevL8aODR0e4tRxTfN0i7SZH9t8LR0hsZz+GO0+/+n/2+dItFRxhAauaHYxEUbXcJjS4R+C0rbRCY3UUnXFOiMtI8mnsnzV/8Fe6PR23mgYAQ+Eg9NwJMbdx4C+PLjT0ShBZVmWmkevZaihIsQqbVgZRLEayOJXqJkaTpoq532snSSySpDF/8oUOg/XZfgX9UqVKrSTZHuRlhtiCUWW2a5hRZZYZxp5hpgoEEGG2a4kUYZbYyxxptgokkmm2Kq6WaYZabZ5lhgvnmWWmmVNdZaZ71NNttqm+122OmoY0447qRTzjnrjMtuuGmLWza45KIrrrrmvAuu2+WI04bauLSkQtBgAJJ8QD0N8hbY5Q2A3U8FqF8B8i1AweNCltdDRyCqjnZswdbgWSB2kduoECSrEwoTwS8duCkUsKGEnSJYs8M1WjgnaFgb5QRnm/fwjihefsYbJ9GJaawStjhiLXaKnKYksly7A0ALowfukBoIUgL3DeQr0q5lJ2DPuJERpD6AWPYs1f10TJyjXc6wmNdpv5psDI0dXA+1exh1ZTieFZlCbOYIb2Fv3EYr1+Fu4/UNYbVqaq/m18M6nowar2hark1vB/BeZLratcjuyTc3EvCO6yyvy6FcqigBekjjKT0vmcoR17+FSEXY4Pr7EzxG966XTVKxvnrDjUcJdJPp+Z3nculxRXbe67jb8tJSaCVdb/D1Vet7PtK87VZXty4zgAQXdJWQKZvz13kqSPDcsvnvcExpf315XevfevQ+U+F5aM1yeOdclrLhcnhfOr4G+KRwXf522e9qWG7TIkZxIkCFjQzbMkdWr1CCI+VhDZz6g769kAkVV72tX8tpkozbJ8dFkrNgVdz0eN0CUt8Al2jSofhUbSgLeuK1/Y1dwVIuribGI7mUKGGcgFKQYGBuMSTEVMCd8OOMUNBts25B22pPw9UWJTYBaQfALC8Z+kWtZlQvntjrn588rHnrQZEDs+ePARDPelQr6hw8ah8z1cgTWLXIU4UT0zOjLAxVoxY99jq+GLPJUeH3acozSF9lEgmQwq8wKoTIM1RoiAZIpsBJOn7qAzLkQW811hYj3mxqCQCqsmrNtgW1MrlmpQmPiuOpbN1/+LG52s/YFRccqYV4EjBXnCdyHLNJtjSVsLU1UKzfpKMk8OIeKwuw3xyyL/YLhaW7NBYrq43GmE2NlGzqaG6IJe4lAZNWRbIgJQYCvmHT7ZzDIylLtKx7jyn8WZExbZc1kyJtUt+s5endsS2OXopLUCVSrTXvgmZU0NBEx6GoKFG6TsPYeQjVyX7eQIe1O2yjsQ9GN/kfijCUgwZ1kc6CD4fk218nLkmNAs1lDAfV3Vk39rwHifWP3B06YikgvKcskhkw1gmBSX2sVv/REz3ak7+U6DaaJS4JxkyCPZ4+LHTShBSHsjg0xVppmCLF3JFB1apwdJC+miVC1zOBwsY4PgHeXBKo1G10sNhoesczlRVPYTiPRTOrm3SGnjhrYM0Lt6MJo8mVchMt4hfhtbqM6BzCWcEq5CPdjmurjLzidhFKfGYPFVQ17Qk2qUZGxMn3qWI9KZbi9bjoImoZcuin6fFTPTQ9DaPigETAMTTsTz1Qsx0rKKLDw+oMELlsklsSbIhRby0jjV3vrK1Hnt4l8NPQZSTPMLH2X5zlWZpkW+ryKXwWFPKvEXVpmvNoe8vbh3OoudPXYhkizKpZ0GX1l2SIeKgzw12VTVLGmcsb7q3EQVGxqSQg1Yes5SQofgL3GPqugRSB/8WAPaBQ8fWAE5ljyKNXJy54C3CMnYTOhdMW7RXvexaaUtaA/7ycIXa8kiHnO3O2rAD0jRLrrIEYNAjrWdds+qHRYJTP5babbEhR2hOri3w47ZM+bfEcCowHKITc90gymDNejx2arv76QzMdfbdS3ZdcnwMIPXzD+sCn1VHND6Myr5pkpD5f6R6fw+3dIaIngfGrGcq0Ntv7lj6vuAh99MdmWedVSVewHaSyySDq6jYH+0rbSttyfTVtmSYsoT4c1bKqZi442ozczxy1pqpKdRwfNHHOalR/Wm32EAqV0U2goRa77+wdSen8SglWiFKkt8ZzP5nP/DQR317aK6+LSTbe22X0m7qdzQ2sFWeL/VlQUgOcN+zcL8rKrl+nik26+lj7HKRRSo9RppHSTp3u5eihnRTL2tO4QUWs0VISGmnMoAbaYL6BplZiyajhZ4hZrRRPQ2JTcBp4N1Bc6dqjT+Dv1l7QADtJjNT3Os5PS0kPAhNkJ1KBitVLoU+K5E83q/mha3sqTv2kyoXzHGzVP6XTGWmgEmU2uxnXWcK5PewUSKt8yqE910HhqSplJctV9dDmeunRhPbXf1W1Hbe4ZtzZoattv5kpYcdJWjlaKhMAguR27y7T3uHTsjjB74UxJoIZ2GRPD0v1tLi+b5hIOldTlkpmVDfVuQkqMSBMCSRwZNx9/rR27K/E7n98+Px7PbRLh1dPlymmhBOKWZnbrh13D1IcxfQRf5wcCRMqTOxmi1ax2yWmpFheMX2jD9Mbr/3LsRILshGGKy2327GcrPuYap53s26BH9sCnpbhp83HmCSLVu7H9RzFOXD8ixVyxTTCE4tO2cmYFBzXOZbT7RIuWfvEg8M9Tx2G3B5m8aTzDD4R0xMhnEQ8XHKP6wFPC5qlMixZlgmGjSNmYTXplWFdbivE6H2H2YgZpqLzKWZBRuj3nqwjkRTHTY+q4NqjJcyO2IxwYsR6QTTPPKaH5SNAh7zPEBzywnsbWWh85lx+Cd2HGXD1mpfM50Ozde9dsFwTZcRrx91nL2dIs917dzGGvZe+4j5Xyngi+T1svMGLQUPUqozcpF4JGaIXN5KWm+EzeWXSJG63F9PSS13wJnt6K/CpD0SwKeobIuDOHQ+P06eWCr8nntxhtEAxFyxLnR0psJMm1pj29MaNtLBXaPzyzynQIM1TLLEdtRFTfnABL94wBp/67ojMFkXbmt/VKHm1DqVJb9bFZlmkVdJeR3CZ4N+rBmw6is56vvHhFUUBIxphlolHg450QqOGKQvvjLouuAO2X9zWTHstjt3nX/Ggutdn83jjFdb0CTbCNMqXwzsZ0zL9QzHLrTn87znm81a3xGfjuAb3u9Ts58IwhrtlNOsj3eHITXNe4c3o72f9ZtNmksMUM2Wz3HuyJGkkkIKfAC7miEBzUXK8SRxJOoQLhp2QI+zGtogNnr5NGHaHk7eIIXrJILna22PxhA/sEhMK0XT+NQZ/PryqvklfVB8oeR9SCymTy3rjjuIs6Y0d3zG/+JC3PVZTiBoJRER2srlsKuQl1KJEinTwNYKXXtHNqW8KBzej5amntmn7hO/50aVSG9y3anfDns1KZj6V56XC0+XRulw/SHqlgd/CkSi9Q0JDFFPhJKNJFi8UE5BROYiX6RYxE4yCgXH6jCrCgl5x4qw3yyGfWOKBKJ2WPRwsd0uv55QS3HPiI7bWJoSKHUqvR25VXwyrZjM6OkmSyfdGMPVcObsfFdh6bTW8HSq3KpCj886qnlc9cO7uzbsHqs6/9fzOpmPVt36cuP0M7oaHO9QP3EmDgkxwL3SsFy/kjCWkd+zPLd7zzOc+/gaeYmxwLU7qiFF2l7hi0CGiaqmUG+RO3gWelhSvUZ5h9QlZCgJ7SB7nxmIUvG+HauRKtihoQIxHxvikHQFaQdx49x1Uvu5n3iI3KJuU9VJiZs6/pRUqVFrfWi3d1zwEPC2NMdfifGRjirTB46phC3lpL9/tFaE9VXfg1P+cgeROZcPWj3xJvP93Y4MbTVTx09+UPPyO+px6+Nn4c3EgEvHdfvAC/rXxjHpMCf7bpniUqyxzzB3jN6VFUXRIH6pnBqxDzRp/zgS2QAV80k6OCPOki4ujRB6w6sJx3sJKtQfd68feN8tgcv3C7ZQ8R6aDjzWtULAINbaX0BjF0nHKty3zBcI3GFRotr4jqvP4PAT7Srz00ZicGrN8m0SnePtYhwcOqAp2c1ufzQh2fhizQp8H5CG3LPMJGoKERsmm2m4lFCuxX52ORv8RT/cbjd90zujMXkmbJrJsnxEzfAffY+9ttU74QsRACpEOOsJZ/qxlIbxEL+oWVrYqClQ2lDqIQcknpz7qluFgR3LcIWLemTMllw1aechltTVro7XxOrmgpqazLVpbVxu5n98fqa2rnfbO2jV18dr8ZSnnzjmR+/h9kaiZADf6RPktGW7IkU7QxaallihIW0CEMNXhMv0gl+weMT0Ro7I0wscZD1X+z+RGpXnIRxfMa3pnHs1zJiNzY9ItNUZd/bJM9/RInmEWMBm1GYto0pnXDIWedJ/kI/xe995cwHsonCjnCa3Fv30KhYQChrDAWoyhqu2d6xcfNe9oi2/7BZfqs/T6C3bxXfX15qf30vrtd3+8pLjk7iMriiv0HI0mcYutTIyAU+Yeryyb2MXcrm7KEwrl8AfkECqZvjAispnjDktm0k3ykkV/XSzO7UrSGGvEFdaJ50+QCV+/P/UU8+TWyuP2hzjJSWq+EUs89UmmwTWx+piyj1ufeW/fvaBTCmm/qTvejiql/BV188V5/CMsuMDCFOnkoztunaAP7GKRt4GInVHP7z25+nlYLn6XFrzQaiTj7rK/HYKljHX3scFfBp+ssv/zRd2LlvYvzXRndkboO5StZUzOZOdWJChxgg6mkuJaMT3kEJ/lKw6aLsH8i8/MNNf8O/Wvx6QfjieSq2y5NVXSNWOZOIrZiWCendDtfxU1nmXqfpO1PeIpMbXMgdipRlH4/QOT/Ly7fHaqRBOWmjdlKuY+G8Gp3gohhxH7Smoe06SzPTqm4Kn5PtDeYEyCmpM3dofU5vyoRrvkcv9x/TY9od++LrHf5PWGdPnz2l89pQLhhKpiVVPrFKgWVDVXm1GxrqqOig4hNdeVaU2aCIIbYVINiUQqoa+71NFPPK8gTTdQe5fQRU07MnRNPaKGD4UD4UIYAZ7/eNvh7REeNKGeL6Qhod82fXXT0w0qdCz0rO6qu2MNCusGSoWFFITX1g5pAa2gLXnN95/ETfqliZsbLt1rZur1mxKX8ufHCVZUwI2tEGGk1v4QosODqoIggv2brOHYhklokacKPO8QJJyGxAGhH4X2k6olCEzVioTYmoIkobU5Y2t+rWdML/u58dj1by1CUFWvaH7q4Y5NFUhD6sxYQ1vU+9TA4D64x1WtRwto92lIJtLtaT1dlwbzv7LeI6PDolfAm/hfId2VXvUUUgvBc+hxAz1WoSAnBrZqdCIYdg10SCx97jik6hhlAs2qCq/lCs/S7iP9mZR1iw9a0zX01bDW1bHyKYQKKIB6EHJQuGf1DpQTO+o6wEVT7uiX7nMabqo/++lllWmr+DHV9QchGqismLIDwSNQG5gwfvYODVqtqRWpNv63BLb4IZwCYRGiKQiK1vSjaXCzv7ICbWyDEEO1DpQHtuADqYfi4WDgCCBNJ+/XI7r2wX9wOjwIoQo12LdZPBlfPxHOCQTAaWD0cJpGc3Z3DtJ6SFOmzoPVi0iOuZM6UcOc6sIqVWW6MuAr/yJlL60irx0Gjg3tGwfGTzBaHU5pRbqNVYvru3IfZmIakhMRZt7AmqMnT1URTZ4AeKR/zlZ1wZ/Unc51ZRBkiKJqTwdaH1vg+CwmJsGHmxNwfUVDdZ+qagLDjH/ZRUECXwZxQlORHHUnEwQVcvC5r1TqmdoM+Orm6uID5R7V/7SpguaHMHE+yrS4vjb3gaLH9Ks++nTZmlWWhDNnQXN3BDZDCPT1E7L3YQHbWlahTfOQYl3o/bVqCyO59KT5PAH0Q9Kn824UQQ0st3g9VHKybt6kQDwpukctLhW0UKa0Lz1lojlB3gAeef0v666c8XH+vvwHNZSonDQ+CeFGCJMTJwRjG5VJCm+uo9nritqczW0mWJbl0hzncDmXzYGxp8fVv+95DA74yzg+/8f0gmEZlrNPG5WavqbaIrf69ObHaJ6W6bVGbZYeZmUgu7mslPV46THCysuwx8ALHYR6mMXenbwHnBsFNEg90fuPFRKwv4MYspfEPEbQADHcKwzC14DKU7CuObFI3ax6zpHgQ/myKN64ro3Bai+HJn75ZKRqliLPIkqzAje6aiRB8JA2TW/bR6pbqpVZsclrMQlKh/CI2wjKhmbDh3hbB9E2zGk8yR55Dfkov+XlE1BYtBxgykZskIO8i/0aJUjskOhUkOJ1ktsdwiw0Cw9jvYltYPsvhIA1Q+r0ETX1+onKhuavtC4/XUdo7rxf5yloXsU8+RLCU7sRnD+3cfqs6ddPn33V7BkPzZi5fWkMnRqCCH4Epz6PlCdWHZRGvREj2B1DT9rBoCJyqcmh7KJkvBs9Hro5A+4apt6uFXmNa2TEbrDb7TPjZzvJZDqUFsC5twr9DVU9U6X+Ta36q3aMH4vsrqjcWOlt9FasWj5p6bSllcvXVFT0rc3WK/z/0ifyp/Nv67wt1BILLDFmBZYrgSkrQNc9wdDtoeD1pb1dSSTPi593hdjujnv2NySR5zxqOXaRCbGkNfrceGPLTcC2Fqsl2WF+7u70cJxsAf8+CtHD+uBJDTwN6lhP+q8ObL0u1Zn6c/nvzwq++5JUHvKsKcJJQ27DDSdGtvsgzxN4PeRfg329wOf+C9h6FmUb2HnMaHypr8hojLJi/0tNBj2PbqBRup5eANz8ZP29RVEc5sOOcO4FRV/twEM2d7Q2X37wil5ZcsC8PNva1JPdt6utafp+1RUFyaXJ/jO4HlYWrv5v3ZnpvhsCfc83OOsdcZsOGWd4MdV0+TRjkEarUTBKk+DODllgVOJHf1eoiJfwdkB9Zu85Z559xjlnnRU460wJz565PVu9m2jxQp9hq9l6x6adm0A2s+vtuIA9ssidufWobykGzn4kec7ebdaOL+gnt++w9lk7+A6xT+yYdO/+a/aDB48NPqZMVjYMHkGTEej+IpkqrxkB+m9bGI9b2G6Tvjhw9TrX+xCo8InGoZ2RNAgLbtvwRcV/JOKmF2bxHLwT8pzIDtwZg/sfx+687WGWAlPvIepQdaFVjeZyBZB8L9ioDlNbC6snCYGk//oR5qx9rP1l09K1bdsA7r+xmxV+6GljH0f8MOi/0RGjIemZ0BPvPCQiIj02rAM7qFd4tVCHAjS7alXEdWCwTWMFdFwQO+VaDP0+eAdBwCxmM6y1Xtdi9nU7mnddk7rrdjLTZAYTbLqzocBwLYkpNiem25yYZXOiyojriwRbLJJtsUizxcIP0Zb3qa0cp67UlbNKGATTNbpG1+iathb2dKBgVqdgVldat6dwN9kw41QAFOipbUM7ukE3DBqcxbbB/NkGy5cbsr5Jje4bphegnd+rtr0ful23T9uBQCjdoTt0x6Cj7azdcuLvx6AylxqMLL4sYQKHbdvg2p+Gy0vL9d13kcwPfnmLHQaHjC8la/ayHTVM7bajIcZKe5hrQP0NqTJOlCgehMNChe0yXPf4Zij3rM1le+SwwW571OjocZ2QqxKHhT0yGlxYLfMuA4LCq2NkNJ4Q9ztw4Iwav6P9YY5gdNj7HT7qUJbFWit02da8HX3+wvOz+YW3MnnqX9ntiyvnv7ig4XnTL6nHneOb/D/+vAABAfs+1u3PbVX63xJBvAB89OKMAMDnP7/7jR8Pu7HZgSkMEPDfGfL97pZ19FEh5icoZ9ZNRaeLhN8fctvnZt9yp+baWQNRLcILQcfAMugOuoVFboOH1KtBFHQOJ/sBLa2gfI0KCcnfRSAgvvsxX/GWi9nmjjNFtdF+/dTvCnK9BGtltsRUNkM/hiPbivUAUh+OTdCbB9fYHOeM+VpJnZmw8RppcjRkSzvPafolgVvotsmrI2FKAPI0rFS/kwf8o/Wk0tjoi60px/Z/Rz59o9AE1yfQofAO5EWmW5SVBPq2jWEV9QBdV1ob1ruRTtxBeyohQyE4tYCehjlYaC8Myt3QVd7iFNijxbAFsscHqqkxaMbAEprv24nmdHtZP9bPdA1JVhPr6GKIcafI80SV42cS0uoWuVZXndcKsJtrsU4fo/qzNWcYllGrlvE+Ok+l0vuEnI5z91AMxksUKwrU2/VmReJiadmH/54qJYDxA3A6cDBwBHA4cCawBYz/gR3AGNsYH9KMPmr68ZcYAjlbJzxByFHMVX5P27qCgDoD4GlQyiABtmUwzoUMIdG9DCkkARlKQNIzPEEpzPDN2YgMTV2KDENVxozAsFOdEUqsjxlRVC0iw9F260X+/Pqou0AA675oPgl0Xyftz36B1ShXZtIZEshAz0AfcisA6NSiwpAz3zRWQq5knphSifiswSpLaSwduw2+iMYEu5sU2PohHk9nEt9VSsFR+Vw8kCBoPPoCL5xgF0uqqr4AujTqZZE+Tm9XGTk4Js1NKxa1DmFTx9ZbNcQPYNm9d3yeku+9JJsHkiclUZJpyW4z2RH7cBMlZYyZXdu1kYrBY3dLHnXc/7l+3CHpphTEKlmlE3MrC740d2siZX4cPaCmtRLOdyWOOxzMpySVJjySQ+ixADPF9UKJuhtl4dapWUuz7SjmZ65H7DpcglfKMBh+Z8xCt2vgCpjz7gAgEZWAKrXvBRqkRrqGUQcYWEprO+WjgkFPYHDHBEw7z+EeI9tWvtFJlA02nRcrHILJneC1UD4eO5fcCoYtgcUxtacm6BbHrMwF/g1Bxzta2DV3FpipJxhQPHHFFk3XxX0FTcMG5u5qG/4RAAA=) format('woff2');
+    font-weight:bold; font-style:normal; font-display:swap;
+  }
+  *{ margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+
+  /* ===== Классика '98 — тема по умолчанию ===== */
+  :root{
+    --silver:#c0c0c0; --silver-d:#a8a8a8; --gray:#808080; --white:#fff; --black:#0a0a0a;
+    --light:#dfdfdf; --navy:#000080; --navy2:#1084d0; --teal:#008080; --field:#fff;
+    --txt:#0a0a0a; --ok:#008000; --okbg:#e3f7e3; --err:#c00000; --errbg:#fde6e6; --warn:#7a5b00; --warnbg:#fff7d6;
+    --ctl-txt:#000; --muted:#404040; --explain-txt:#303030;
+    --titlebar:linear-gradient(90deg, var(--navy), var(--navy2));
+    --titlebar-inactive:linear-gradient(90deg, #7b7b7b, #b4b4b4);
+    --analogy-bg:#eef3ff; --progress-a:#000082;
+    --desktop-bg:var(--teal);
+    --desktop-grad:linear-gradient(0deg, rgba(0,0,0,.08), rgba(0,0,0,0) 40%),
+      radial-gradient(120% 90% at 50% 0%, #0a9a9a 0%, #008080 55%, #006a6a 100%);
+    --bevel-out: inset -1px -1px var(--black), inset 1px 1px var(--white), inset -2px -2px var(--gray), inset 2px 2px var(--light);
+    --bevel-in: inset -1px -1px var(--white), inset 1px 1px var(--gray), inset -2px -2px var(--light), inset 2px 2px var(--black);
+    --bevel-press: inset -1px -1px var(--white), inset 1px 1px var(--black), inset -2px -2px var(--light), inset 2px 2px var(--gray);
+    --font:'StatPix','MS Sans Serif','Tahoma','Segoe UI',sans-serif;
+    --tbh:30px;
+    --pblk:11px; --pgap:3px;
+  }
+  html[data-theme="dark"]{
+    --silver:#3a3a3a; --silver-d:#2b2b2b; --gray:#161616; --white:#6c6c6c; --black:#000;
+    --light:#525252; --navy:#5aa6ff; --navy2:#2f6db8; --teal:#1a1a1a; --field:#242424;
+    --txt:#e8e8e8; --ctl-txt:#ececec; --muted:#9a9a9a; --explain-txt:#bdbdbd;
+    --ok:#5fd35f; --okbg:#15301a; --err:#ff7373; --errbg:#3a1515; --warn:#e6c14d; --warnbg:#36300f;
+    --titlebar:linear-gradient(90deg,#0c3c70,#1670c2);
+    --titlebar-inactive:linear-gradient(90deg,#2a2a2a,#444);
+    --analogy-bg:#1d2940; --progress-a:#3f86df;
+    --desktop-bg:#141414;
+    --desktop-grad:linear-gradient(0deg, rgba(0,0,0,.25), rgba(0,0,0,0) 40%),
+      radial-gradient(120% 90% at 50% 0%, #2c2c2c 0%, #1a1a1a 55%, #0d0d0d 100%);
+  }
+  html[data-theme="pride"]{
+    --silver:#34343a; --silver-d:#26262b; --gray:#151517; --white:#6a6a72; --black:#000;
+    --light:#4f4f57; --navy:#ff79c6; --navy2:#bd5cff; --teal:#16161a; --field:#222228;
+    --txt:#efeff2; --ctl-txt:#f0f0f3; --muted:#a6a0b0; --explain-txt:#c6c2cf;
+    --ok:#56d364; --okbg:#15301c; --err:#ff7b7b; --errbg:#3a1620; --warn:#ecc84f; --warnbg:#332b12;
+    --titlebar:linear-gradient(90deg,#000000,#784f17,#5bcefa,#f5a9b8,#ffffff,#e40303,#ff8c00,#ffed00,#008026,#0057b7,#750787);
+    --titlebar-inactive:linear-gradient(90deg,#26262b,#3a3a42);
+    --analogy-bg:#2a1d3a; --progress-a:#ff79c6;
+    --desktop-bg:#0f0f12;
+    --desktop-grad:linear-gradient(0deg, rgba(0,0,0,.28), rgba(0,0,0,0) 40%),
+      radial-gradient(130% 100% at 50% 0%, #3a2350 0%, #1c1430 45%, #0e0c16 100%);
+  }
+  html[data-theme="pride"] .titlebar.active .ttl,
+  html[data-theme="pride"] .titlebar.active .ico{ text-shadow:0 0 2px rgba(0,0,0,.95), 0 1px 1px rgba(0,0,0,.85); }
+  html[data-theme="pride"] .progress-fill{ background:linear-gradient(90deg,#000000,#784f17,#5bcefa,#f5a9b8,#ffffff,#e40303,#ff8c00,#ffed00,#008026,#0057b7,#750787); }
+  html[data-theme="pride"] .acc-head .tnum{ background:#9b30d6; }
+  /* Pride: каждый блок-вариант — свой цвет прогресс-флага (тёмная подложка + яркая боковая полоса) */
+  html[data-theme="pride"] .opts .opt{ position:relative; padding-left:16px; }
+  html[data-theme="pride"] .opts .opt:not(.correct):not(.wrong):nth-child(6n+1){ background:#3e2329; box-shadow:inset 5px 0 0 #e40303, var(--bevel-out); }
+  html[data-theme="pride"] .opts .opt:not(.correct):not(.wrong):nth-child(6n+2){ background:#3f2f1b; box-shadow:inset 5px 0 0 #ff8c00, var(--bevel-out); }
+  html[data-theme="pride"] .opts .opt:not(.correct):not(.wrong):nth-child(6n+3){ background:#1c3325; box-shadow:inset 5px 0 0 #2fb24c, var(--bevel-out); }
+  html[data-theme="pride"] .opts .opt:not(.correct):not(.wrong):nth-child(6n+4){ background:#1d2b48; box-shadow:inset 5px 0 0 #3a86e6, var(--bevel-out); }
+  html[data-theme="pride"] .opts .opt:not(.correct):not(.wrong):nth-child(6n+5){ background:#321f44; box-shadow:inset 5px 0 0 #b15cff, var(--bevel-out); }
+  html[data-theme="pride"] .opts .opt:not(.correct):not(.wrong):nth-child(6n){ background:#44293a; box-shadow:inset 5px 0 0 #f5a9b8, var(--bevel-out); }
+  html[data-theme="pride"] .opts .opt .cbx{ background:#1a1a20; }
+
+  body{
+    font-family:var(--font); color:var(--txt); font-size:15px; line-height:1.45;
+    -webkit-font-smoothing:none; overscroll-behavior:none;
+    background:var(--desktop-bg); background-image:var(--desktop-grad);
+    min-height:100vh; min-height:100dvh;
+  }
+
+  /* ===================== РАБОЧИЙ СТОЛ + ОКНО ===================== */
+  .desktop{
+    display:flex; justify-content:center; align-items:center;
+    min-height:100vh; min-height:100dvh; width:100%; padding:10px;
+    padding-top:calc(10px + env(safe-area-inset-top));
+    padding-bottom:calc(10px + var(--tbh) + env(safe-area-inset-bottom));
+    padding-left:calc(10px + env(safe-area-inset-left));
+    padding-right:calc(10px + env(safe-area-inset-right));
+  }
+  .window{
+    width:100%; max-width:520px; background:var(--silver); box-shadow:var(--bevel-out);
+    padding:3px; display:flex; flex-direction:column; position:relative;
+    height:calc(100dvh - 20px - var(--tbh) - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+    max-height:calc(100dvh - 20px - var(--tbh) - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  }
+  .titlebar{
+    display:flex; align-items:center; gap:6px; background:var(--titlebar-inactive);
+    color:#dcdcdc; padding:3px 3px 3px 5px; user-select:none; flex:0 0 auto;
+  }
+  .titlebar.active{ background:var(--titlebar); color:#fff; }
+  .titlebar .ico{ width:16px; height:16px; flex:0 0 auto; display:flex; }
+  .titlebar .ico svg{ width:16px; height:16px; display:block; }
+  .titlebar .ttl{ font-weight:bold; font-size:13px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex:1; }
+  .winbtns{ display:flex; gap:2px; }
+  .winbtn{
+    width:21px; height:18px; background:var(--silver); color:var(--ctl-txt); box-shadow:var(--bevel-out);
+    font-size:11px; font-weight:bold; display:flex; align-items:center; justify-content:center; line-height:1;
+    cursor:pointer; touch-action:manipulation; padding:0 0 1px; font-family:var(--font);
+  }
+  .winbtn:active{ box-shadow:var(--bevel-press); }
+  .winbtn.hidden{ display:none; }
+  .menubar{ display:flex; padding:2px 2px 3px; flex:0 0 auto; user-select:none; }
+  .menu-i{ padding:3px 8px; font-size:13px; cursor:pointer; touch-action:manipulation; }
+  .menu-i u{ text-decoration:underline; }
+  .menu-i:active{ background:var(--navy); color:#fff; }
+  .tabs{ display:flex; gap:2px; padding:4px 4px 0; flex:0 0 auto; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; }
+  .tabs::-webkit-scrollbar{ display:none; }
+  .tab{
+    flex:0 0 auto; background:var(--silver); padding:6px 11px 7px; font-size:13px; white-space:nowrap;
+    box-shadow:inset 1px 1px var(--white), inset -1px 0 var(--gray), inset -2px 0 var(--light);
+    cursor:pointer; touch-action:manipulation; position:relative; top:2px; color:var(--ctl-txt); text-align:center;
+    border-bottom:1px solid var(--gray);
+  }
+  .tab.active{ font-weight:bold; top:0; padding-bottom:9px; z-index:2; border-bottom:none; }
+  .body{
+    background:var(--silver); box-shadow:var(--bevel-out); margin:0 3px 3px; padding:11px;
+    flex:1 1 auto; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; position:relative; z-index:1;
+  }
+  .statusbar{ display:flex; gap:3px; padding:3px; flex:0 0 auto; }
+  .status-cell{ box-shadow:var(--bevel-in); background:var(--silver); padding:3px 7px; font-size:12px; white-space:nowrap; }
+  .status-cell.grow{ flex:1; overflow:hidden; text-overflow:ellipsis; }
+  .resize-grip{ display:none; position:absolute; right:0; bottom:0; width:18px; height:18px; cursor:nwse-resize; z-index:5; touch-action:none; }
+  .resize-grip::after{
+    content:''; position:absolute; right:2px; bottom:2px; width:13px; height:13px; background-repeat:no-repeat;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Cg fill='%23808080'%3E%3Crect x='8' y='1' width='2' height='2'/%3E%3Crect x='4' y='5' width='2' height='2'/%3E%3Crect x='8' y='5' width='2' height='2'/%3E%3Crect x='0' y='9' width='2' height='2'/%3E%3Crect x='4' y='9' width='2' height='2'/%3E%3Crect x='8' y='9' width='2' height='2'/%3E%3C/g%3E%3Cg fill='%23fff'%3E%3Crect x='9' y='2' width='1' height='1'/%3E%3Crect x='5' y='6' width='1' height='1'/%3E%3Crect x='9' y='6' width='1' height='1'/%3E%3Crect x='1' y='10' width='1' height='1'/%3E%3Crect x='5' y='10' width='1' height='1'/%3E%3Crect x='9' y='10' width='1' height='1'/%3E%3C/g%3E%3C/svg%3E");
+  }
+
+  /* ===== Режим ПК/планшета: перетаскивание + изменение размера ===== */
+  body.dmode .desktop{ display:block; padding:0; min-height:0; }
+  body.dmode .window{
+    position:fixed; max-width:none; max-height:none; height:auto; z-index:10; padding:3px;
+    box-shadow:var(--bevel-out), 2px 2px 8px rgba(0,0,0,.4);
+  }
+  body.dmode .titlebar{ cursor:move; touch-action:none; }
+  body.dmode .resize-grip{ display:block; }
+  body.dmode .window.maximized{ left:0 !important; top:0 !important; box-shadow:var(--bevel-out); }
+  body.dmode .window.maximized .titlebar{ cursor:default; }
+  body.dmode .window.maximized .resize-grip{ display:none; }
+  body.dragging *{ user-select:none !important; }
+
+  /* ===================== ОБЩИЕ ЭЛЕМЕНТЫ ===================== */
+  h2{ font-size:17px; margin-bottom:9px; }
+  p{ margin-bottom:8px; }
+  .small{ font-size:13px; }
+  .muted{ color:var(--muted); }
+  .panel{ background:var(--field); box-shadow:var(--bevel-in); padding:11px; margin-bottom:10px; }
+  .panel.silver{ background:var(--silver); }
+  .btn{
+    background:var(--silver); box-shadow:var(--bevel-out); padding:9px 14px; font-family:var(--font); font-size:14px; color:var(--ctl-txt);
+    cursor:pointer; touch-action:manipulation; min-height:42px; user-select:none; display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  }
+  .btn:active{ box-shadow:var(--bevel-press); }
+  .btn:focus-visible{ outline:1px dotted var(--ctl-txt); outline-offset:-4px; }
+  .btn.primary{ font-weight:bold; }
+  .btn.wide{ width:100%; }
+  .btn[disabled]{ color:var(--gray); cursor:default; }
+  .btn-row{ display:flex; gap:8px; flex-wrap:wrap; }
+  .btn-row .btn{ flex:1 1 auto; }
+  label.field-row{ display:flex; align-items:center; gap:8px; margin-bottom:10px; font-size:14px; cursor:pointer; }
+  select{
+    font-family:var(--font); font-size:15px; padding:8px; background:var(--field); box-shadow:var(--bevel-in);
+    border:none; color:var(--ctl-txt); flex:1; min-height:40px; -webkit-appearance:none; appearance:none;
+  }
+  .check{ width:18px; height:18px; flex:0 0 auto; background:var(--field); box-shadow:var(--bevel-in); display:inline-flex; align-items:center; justify-content:center; font-size:13px; line-height:1; color:var(--ctl-txt); }
+
+  /* ===== Тест ===== */
+  .qhead{ display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px; flex-wrap:wrap; }
+  .qcount{ font-weight:bold; font-size:13px; }
+  .topictag{ font-size:11px; background:var(--silver); box-shadow:var(--bevel-in); padding:3px 7px; color:var(--navy); }
+  .progress{ background:var(--field); box-shadow:var(--bevel-in); height:22px; padding:3px; margin-bottom:12px; }
+  .progress-fill{
+    height:100%; width:0%; background:var(--progress-a);
+    -webkit-mask:repeating-linear-gradient(90deg,#000 0 var(--pblk),transparent var(--pblk) calc(var(--pblk) + var(--pgap)));
+    mask:repeating-linear-gradient(90deg,#000 0 var(--pblk),transparent var(--pblk) calc(var(--pblk) + var(--pgap)));
+    transition:width .18s ease;
+  }
+  .qtext{ background:var(--field); box-shadow:var(--bevel-in); padding:12px; margin-bottom:10px; font-size:15.5px; font-weight:bold; }
+  .multitip{ background:var(--warnbg); border:1px solid #e3cf7a; color:var(--warn); padding:7px 10px; font-size:12.5px; margin-bottom:10px; display:flex; align-items:flex-start; gap:6px; }
+  .opts{ display:flex; flex-direction:column; gap:8px; }
+  .opt{
+    display:flex; align-items:flex-start; gap:9px; text-align:left; background:var(--silver); box-shadow:var(--bevel-out);
+    padding:11px 12px; font-family:var(--font); font-size:15px; color:var(--ctl-txt); cursor:pointer; touch-action:manipulation; min-height:48px; width:100%; line-height:1.4;
+  }
+  .opt:active{ box-shadow:var(--bevel-press); }
+  .opt .num{ font-weight:bold; flex:0 0 auto; }
+  .opt .cbx{ flex:0 0 auto; width:17px; height:17px; background:var(--field); box-shadow:var(--bevel-in); display:inline-flex; align-items:center; justify-content:center; font-size:12px; line-height:1; color:var(--ctl-txt); margin-top:1px; }
+  .opt.sel{ box-shadow:var(--bevel-press); }
+  .opt .mk{ margin-left:auto; flex:0 0 auto; font-weight:bold; font-size:16px; padding-left:6px; }
+  .opt.correct{ background:var(--okbg); box-shadow:inset 0 0 0 2px var(--ok), var(--bevel-in); }
+  .opt.correct .mk{ color:var(--ok); }
+  .opt.correct.missed{ background:var(--field); box-shadow:inset 0 0 0 2px var(--ok), var(--bevel-in); opacity:.9; }
+  .opt.wrong{ background:var(--errbg); box-shadow:inset 0 0 0 2px var(--err), var(--bevel-in); }
+  .opt.wrong .mk{ color:var(--err); }
+  .opt.locked{ cursor:default; }
+  .opt.dim{ opacity:.7; }
+  .explain{ margin-top:12px; background:var(--field); box-shadow:var(--bevel-in); padding:11px; font-size:14px; display:none; }
+  .explain.show{ display:block; }
+  .explain .lead{ font-weight:bold; margin-bottom:4px; }
+  .explain .lead.ok{ color:var(--ok); }
+  .explain .lead.no{ color:var(--err); }
+  .ambnote{ margin-top:8px; background:var(--warnbg); border:1px solid #e3cf7a; padding:8px; font-size:12.5px; color:var(--warn); }
+  .nav-row{ display:flex; gap:8px; margin-top:14px; }
+  .nav-row .btn{ flex:1; }
+  .score-big{ text-align:center; padding:6px 0 2px; }
+  .score-num{ font-size:30px; font-weight:bold; color:var(--navy); }
+  .score-pct{ font-size:16px; }
+  .grade{ text-align:center; font-size:15px; margin:6px 0 12px; font-weight:bold; }
+  .review-item{ background:var(--field); box-shadow:var(--bevel-in); padding:10px; margin-bottom:8px; font-size:13.5px; }
+  .review-item .rq{ font-weight:bold; margin-bottom:5px; }
+  .review-item .ra{ margin-bottom:2px; }
+  .ra .x{ color:var(--err); font-weight:bold; }
+  .ra .v{ color:var(--ok); font-weight:bold; }
+  .review-item .re{ margin-top:5px; color:var(--explain-txt); }
+
+  /* ===== Темы (конспекты) ===== */
+  .acc-item{ margin-bottom:7px; }
+  .acc-head{
+    width:100%; text-align:left; display:flex; align-items:center; gap:9px; background:var(--silver); box-shadow:var(--bevel-out);
+    padding:11px 12px; font-family:var(--font); font-size:14.5px; font-weight:bold; color:var(--ctl-txt); cursor:pointer; touch-action:manipulation; min-height:46px;
+  }
+  .acc-head:active{ box-shadow:var(--bevel-press); }
+  .acc-head .tnum{ flex:0 0 auto; width:22px; height:22px; background:var(--navy); color:#fff; display:flex; align-items:center; justify-content:center; font-size:12px; box-shadow:var(--bevel-in); }
+  .acc-head .arr{ margin-left:auto; flex:0 0 auto; font-size:12px; }
+  .acc-body{ display:none; background:var(--field); box-shadow:var(--bevel-in); padding:12px; margin-top:-1px; font-size:14px; }
+  .acc-body.show{ display:block; }
+  .sec-l{ font-weight:bold; font-size:12px; text-transform:uppercase; letter-spacing:.4px; color:var(--navy); margin:11px 0 5px; }
+  .acc-body .sec-l:first-child{ margin-top:0; }
+  .acc-body ul{ margin:0 0 4px; padding-left:20px; }
+  .acc-body li{ margin-bottom:4px; }
+  .analogy{ background:var(--analogy-bg); border-left:3px solid var(--navy); padding:9px 10px; font-style:italic; }
+
+  /* ===== Карточки ===== */
+  .card{ background:var(--field); box-shadow:var(--bevel-in); padding:18px 14px; min-height:230px; display:flex; flex-direction:column; gap:12px; }
+  .card .ctop{ display:flex; justify-content:space-between; gap:8px; font-size:12px; color:var(--navy); }
+  .card .cq{ font-size:16.5px; font-weight:bold; flex:1; display:flex; align-items:center; }
+  .card .ca{ font-size:15px; }
+  .card .ca .cans{ color:var(--ok); font-weight:bold; }
+  .card .ce{ font-size:13.5px; color:var(--explain-txt); margin-top:6px; }
+
+  /* ===== О тесте ===== */
+  .about-row{ font-size:13.5px; margin-bottom:8px; }
+  .about-row b{ display:block; font-size:11px; text-transform:uppercase; letter-spacing:.4px; color:var(--navy); margin-bottom:1px; }
+  .siglist{ display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+  .sigchip{ background:var(--warnbg); border:1px solid #e3cf7a; padding:3px 8px; font-size:12px; color:var(--warn); }
+  .multichip{ background:var(--analogy-bg); border:1px solid var(--navy); padding:3px 8px; font-size:12px; color:var(--navy); }
+  .heart{ text-align:center; font-size:12px; color:var(--muted); margin-top:12px; }
+
+  /* ===== Настройки ===== */
+  .theme-list{ display:flex; flex-direction:column; gap:8px; }
+  .theme-opt{
+    display:flex; align-items:center; gap:10px; text-align:left; width:100%; background:var(--silver); box-shadow:var(--bevel-out);
+    padding:11px 12px; font-family:var(--font); font-size:14px; color:var(--ctl-txt); cursor:pointer; touch-action:manipulation; min-height:56px;
+  }
+  .theme-opt:active{ box-shadow:var(--bevel-press); }
+  .theme-opt.sel{ box-shadow:inset 0 0 0 2px var(--navy), var(--bevel-out); }
+  .theme-opt .radio{ flex:0 0 auto; width:18px; height:18px; background:var(--field); box-shadow:var(--bevel-in); display:inline-flex; align-items:center; justify-content:center; font-size:11px; color:var(--navy); }
+  .theme-opt .theme-ic{ flex:0 0 auto; font-size:20px; line-height:1; }
+  .theme-opt .theme-meta{ display:flex; flex-direction:column; gap:2px; flex:1; min-width:0; }
+  .theme-opt .theme-name{ font-weight:bold; }
+  .theme-opt .theme-desc{ font-size:12px; color:var(--muted); line-height:1.35; }
+  .theme-opt .theme-prev{ flex:0 0 auto; width:42px; height:28px; box-shadow:var(--bevel-in); }
+  .tp-light{ background:linear-gradient(135deg,#008080 0 50%,#c0c0c0 50% 100%); }
+  .tp-dark{ background:linear-gradient(135deg,#1a1a1a 0 50%,#3a3a3a 50% 100%); }
+  .tp-pride{ background:linear-gradient(90deg,#000000,#784f17,#5bcefa,#f5a9b8,#ffffff,#e40303,#ff8c00,#ffed00,#008026,#0057b7,#750787); }
+  .set-toggle{
+    display:flex; align-items:center; gap:11px; width:100%; text-align:left; background:var(--silver); box-shadow:var(--bevel-out);
+    padding:11px 12px; font-family:var(--font); font-size:14px; color:var(--ctl-txt); cursor:pointer; touch-action:manipulation; min-height:52px;
+  }
+  .set-toggle:active{ box-shadow:var(--bevel-press); }
+  .set-toggle .si{ flex:0 0 auto; font-size:18px; }
+  .set-toggle .sm{ flex:1; display:flex; flex-direction:column; gap:2px; }
+  .set-toggle .sm b{ font-weight:bold; }
+  .set-toggle .sm span{ font-size:12px; color:var(--muted); }
+  .set-toggle .sw{ flex:0 0 auto; padding:4px 10px; box-shadow:var(--bevel-in); background:var(--field); font-size:12px; font-weight:bold; min-width:54px; text-align:center; }
+  .set-toggle .sw.on{ color:var(--ok); }
+  .set-toggle .sw.off{ color:var(--gray); }
+
+  /* ===== Диалог ===== */
+  .overlay{ position:fixed; inset:0; background:rgba(0,0,0,.28); display:none; align-items:center; justify-content:center; padding:16px; z-index:90; }
+  .overlay.show{ display:flex; }
+  .dialog{ width:100%; max-width:340px; background:var(--silver); box-shadow:var(--bevel-out); padding:3px; }
+  .dialog .titlebar{ background:var(--titlebar); color:#fff; }
+  .dialog .titlebar .ttl{ font-size:12px; }
+  .dialog-body{ padding:16px 14px; font-size:14px; }
+  .dialog-foot{ display:flex; gap:8px; justify-content:center; flex-wrap:wrap; padding:0 14px 14px; }
+  .dialog-foot .btn{ min-width:84px; }
+  .hidden{ display:none !important; }
+
+  /* ===================== ПАНЕЛЬ ЗАДАЧ ===================== */
+  .taskbar{
+    position:fixed; left:0; right:0; bottom:0; height:var(--tbh); z-index:60;
+    background:var(--silver); box-shadow:inset 0 1px var(--white), inset 0 2px var(--light);
+    display:flex; align-items:center; gap:4px; padding:3px 4px;
+    padding-bottom:calc(3px + env(safe-area-inset-bottom)); user-select:none;
+  }
+  .start-btn{
+    flex:0 0 auto; display:flex; align-items:center; gap:5px; background:var(--silver); box-shadow:var(--bevel-out);
+    padding:3px 9px 3px 5px; font-family:var(--font); font-size:13px; font-weight:bold; color:var(--ctl-txt);
+    cursor:pointer; touch-action:manipulation; height:24px;
+  }
+  .start-btn:active,.start-btn.open{ box-shadow:var(--bevel-press); }
+  .start-btn .flag{ width:17px; height:15px; flex:0 0 auto; display:block; }
+  .task-strip{ flex:1 1 auto; display:flex; gap:4px; overflow:hidden; padding:0 2px; }
+  .task-btn{
+    flex:0 1 200px; min-width:0; display:flex; align-items:center; gap:6px; background:var(--silver); box-shadow:var(--bevel-press);
+    padding:3px 8px; font-family:var(--font); font-size:12.5px; color:var(--ctl-txt); height:24px;
+    cursor:pointer; touch-action:manipulation; text-align:left;
+  }
+  .task-btn.min{ box-shadow:var(--bevel-out); font-weight:normal; }
+  .task-btn .ti{ width:15px; height:15px; flex:0 0 auto; display:flex; }
+  .task-btn .ti svg{ width:15px; height:15px; }
+  .task-btn .tt{ flex:1; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:bold; }
+  .task-btn.min .tt{ font-weight:normal; }
+  .tray{
+    flex:0 0 auto; margin-left:auto; display:flex; align-items:center; gap:8px;
+    box-shadow:var(--bevel-in); background:var(--silver); padding:2px 8px; height:24px;
+  }
+  .tray-btn{ flex:0 0 auto; font-size:14px; line-height:1; cursor:pointer; touch-action:manipulation; padding:1px 2px; background:none; border:none; color:var(--ctl-txt); }
+  .clock{ flex:0 0 auto; font-size:12px; color:var(--ctl-txt); min-width:38px; text-align:center; font-variant-numeric:tabular-nums; }
+
+  /* ===== Меню «Пуск» ===== */
+  .startmenu{
+    position:fixed; left:4px; bottom:calc(var(--tbh) + env(safe-area-inset-bottom) + 1px); z-index:70;
+    width:256px; max-width:calc(100vw - 8px); background:var(--silver); box-shadow:var(--bevel-out);
+    padding:3px; display:none;
+    min-height:304px;
+    max-height:calc(100vh - var(--tbh) - env(safe-area-inset-bottom) - 14px);
+  }
+  .startmenu.show{ display:flex; }
+  .startmenu .sm-banner{
+    flex:0 0 auto; width:38px; align-self:stretch;
+    background:linear-gradient(0deg,#06063a 0%,#000084 42%,#1571d6 100%);
+    color:#fff; writing-mode:vertical-rl; transform:rotate(180deg);
+    display:flex; align-items:center; justify-content:flex-end;
+    font-weight:bold; font-size:19px; line-height:1; padding:10px 6px 12px; letter-spacing:1px;
+    text-shadow:1px 1px 0 rgba(0,0,0,.5); user-select:none;
+  }
+  .startmenu .sm-banner b{ color:#fff; }
+  .startmenu .sm-banner i{ font-style:normal; font-weight:normal; color:#cfe0ff; }
+  .startmenu .sm-list{ flex:1 1 auto; display:flex; flex-direction:column; padding:2px 2px 1px; min-width:0; }
+  .sm-item{
+    display:flex; align-items:center; gap:11px; padding:9px 12px; font-size:14px; color:var(--ctl-txt);
+    cursor:pointer; touch-action:manipulation; flex:1 1 auto; min-height:44px; background:none; border:none; text-align:left; font-family:var(--font); width:100%;
+  }
+  .sm-item:hover,.sm-item:active{ background:var(--navy); color:#fff; }
+  .sm-item .smi{ flex:0 0 auto; font-size:19px; width:24px; text-align:center; }
+  .sm-item .sms{ flex:1; }
+  .sm-sep{ height:1px; background:var(--gray); box-shadow:0 1px var(--white); margin:4px 6px; }
+
+  /* ===== Узкие экраны ===== */
+  @media (max-width:380px){
+    body{ font-size:14px; }
+    .body{ padding:9px; }
+    .opt{ font-size:14px; padding:10px; }
+    .qtext{ font-size:14.5px; }
+    .tab{ padding:6px 8px 7px; font-size:12.5px; }
+    .clock{ min-width:34px; }
+  }
+</style>
+</head>
+<body>
+<div class="desktop">
+  <div class="window" id="win" role="application" aria-label="Тренажёр по статистике">
+    <div class="titlebar active" id="titlebar">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><rect x="0.5" y="0.5" width="15" height="15" fill="#fff" stroke="#000"/><rect x="3" y="9" width="2.4" height="4" fill="#000080"/><rect x="6.8" y="6" width="2.4" height="7" fill="#008000"/><rect x="10.6" y="3" width="2.4" height="10" fill="#c00000"/></svg></span>
+      <span class="ttl">Статистика '98 — тренажёр</span>
+      <span class="winbtns">
+        <button class="winbtn" data-act="winmin" aria-label="Свернуть" title="Свернуть">_</button>
+        <button class="winbtn hidden" id="btn-max" data-act="winmax" aria-label="Развернуть" title="Развернуть">□</button>
+        <button class="winbtn" data-act="winclose" aria-label="Закрыть" title="Закрыть">✕</button>
+      </span>
+    </div>
+    <div class="menubar">
+      <span class="menu-i" data-act="menu-file"><u>Ф</u>айл</span>
+      <span class="menu-i" data-act="menu-view"><u>В</u>ид</span>
+      <span class="menu-i" data-act="tab" data-arg="about"><u>?</u></span>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-act="tab" data-arg="quiz">📝 Тест</button>
+      <button class="tab" data-act="tab" data-arg="theory">📚 Темы</button>
+      <button class="tab" data-act="tab" data-arg="cards">🃏 Карточки</button>
+      <button class="tab" data-act="tab" data-arg="about">ℹ️ О тесте</button>
+      <button class="tab" data-act="tab" data-arg="settings">⚙️ Настройки</button>
+    </div>
+    <div class="body" id="body"><div id="fallback">
+      <noscript><div class="panel" style="background:var(--warnbg);border:1px solid #e3cf7a;color:var(--warn);"><b>⚠ JavaScript отключён.</b> Включите JavaScript в браузере, чтобы запустить тренажёр.</div></noscript>
+      <h2>Тренажёр по статистике</h2>
+      <div class="panel" style="background:var(--warnbg);border:1px solid #e3cf7a;color:var(--warn);">
+        <b>Похоже, файл открыт в режиме предпросмотра.</b><br>
+        На iPhone и iPad встроенный просмотрщик (Quick Look) не запускает интерактив, а открыть локальный HTML прямо в Safari Apple не даёт. Чтобы тест заработал, открой файл в бесплатном приложении <b>Documents</b> (Readdle):<br>
+        <b>1.</b> Установи «<b>Documents — Файловый менеджер</b>» из App Store.<br>
+        <b>2.</b> Открой этот файл в нём: кнопка «Поделиться» <span style="white-space:nowrap;">(квадрат со стрелкой ↑)</span> → <b>«Documents»</b> — или найди файл во вкладке «Файлы» внутри самого приложения.<br>
+        <b>3.</b> Нажми на файл внутри Documents — встроенный браузер запустит тренажёр.<br>
+        <span class="small muted">На компьютере (Mac / Windows) файл открывается двойным кликом в любом браузере — приложение не нужно.</span>
+      </div>
+      <div class="panel">Проверь себя по тесту промежуточной аттестации. Нажимай вариант — сразу увидишь, верно ли, и почему.</div>
+      <div class="panel silver small">В тренажёре: 60 вопросов · 5 вкладок — Тест, Темы, Карточки, О тесте, Настройки.</div>
+    </div></div>
+    <div class="statusbar">
+      <span class="status-cell grow" id="st-left">Готов</span>
+      <span class="status-cell" id="st-right">60 вопросов</span>
+    </div>
+    <div class="resize-grip" id="grip" aria-hidden="true"></div>
+  </div>
+</div>
+
+<!-- ===== Панель задач ===== -->
+<div class="taskbar" id="taskbar">
+  <button class="start-btn" id="startbtn" data-act="start-menu" aria-label="Пуск">
+    <span class="flag" aria-hidden="true"><svg viewBox="0 0 18 16" xmlns="http://www.w3.org/2000/svg"><g transform="skewY(-7)"><rect x="1" y="3" width="7" height="6" rx="0.6" fill="#ff3b30"/><rect x="9" y="3" width="7" height="6" rx="0.6" fill="#34c759"/><rect x="1" y="10.4" width="7" height="6" rx="0.6" fill="#0a84ff"/><rect x="9" y="10.4" width="7" height="6" rx="0.6" fill="#ffcc00"/></g></svg></span>
+    Пуск
+  </button>
+  <div class="task-strip">
+    <button class="task-btn" id="taskbtn" data-act="task-btn">
+      <span class="ti" aria-hidden="true"><svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg"><rect x="0.5" y="0.5" width="15" height="15" fill="#fff" stroke="#000"/><rect x="3" y="9" width="2.4" height="4" fill="#000080"/><rect x="6.8" y="6" width="2.4" height="7" fill="#008000"/><rect x="10.6" y="3" width="2.4" height="10" fill="#c00000"/></svg></span>
+      <span class="tt">Статистика '98</span>
+    </button>
+  </div>
+  <div class="tray">
+    <button class="tray-btn" id="soundbtn" data-act="sound" aria-label="Звук" title="Звук клика">🔊</button>
+    <span class="clock" id="clock">--:--</span>
+  </div>
+</div>
+
+<!-- ===== Меню «Пуск» ===== -->
+<div class="startmenu" id="startmenu">
+  <div class="sm-banner"><b>Статистика</b> <i>'98</i></div>
+  <div class="sm-list">
+    <button class="sm-item" data-act="sm" data-arg="new"><span class="smi">📝</span><span class="sms">Новый тест</span></button>
+    <button class="sm-item" data-act="sm" data-arg="theory"><span class="smi">📚</span><span class="sms">Темы</span></button>
+    <button class="sm-item" data-act="sm" data-arg="cards"><span class="smi">🃏</span><span class="sms">Карточки</span></button>
+    <button class="sm-item" data-act="sm" data-arg="settings"><span class="smi">⚙️</span><span class="sms">Настройки</span></button>
+    <div class="sm-sep"></div>
+    <button class="sm-item" data-act="sm" data-arg="sound"><span class="smi" id="sm-snd-ic">🔊</span><span class="sms" id="sm-snd-tx">Звук: вкл.</span></button>
+    <button class="sm-item" data-act="sm" data-arg="about"><span class="smi">ℹ️</span><span class="sms">О тренажёре</span></button>
+  </div>
+</div>
+
+<!-- ===== Диалог ===== -->
+<div class="overlay" id="overlay">
+  <div class="dialog">
+    <div class="titlebar active"><span class="ttl" id="dlg-title">Сообщение</span></div>
+    <div class="dialog-body" id="dlg-body">…</div>
+    <div class="dialog-foot" id="dlg-foot"></div>
+  </div>
+</div>
+
+<script>
+"use strict";
+/* ======= Встроенный звук клика (для автономной работы офлайн) ======= */
+var CLICK_B64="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";
+
+/* ======= Данные теста ======= */
+var TOPICS = ["Базовые понятия","Данные и выборка","Центр и рассеяние","Нормальное распределение",
+  "Стьюдент и χ²","Оценки и интервалы","Гипотезы и критерии","Критерии согласия","Непараметрика","Корреляция и регрессия"];
+
+var Q = [
+ {n:1,t:0,q:"Что такое статистическая совокупность?",o:["Совокупность всех возможных объектов","Выборочная совокупность","Множество объектов, объединённых общим признаком","Вариационный ряд интервальных значений"],c:2,e:"Совокупность держится на общем признаке. «Все возможные объекты» — это генеральная совокупность."},
+ {n:2,t:2,q:"Как определяется мода?",o:["По среднему значению интервального ряда","Наиболее часто встречающееся значение","Серединное значение центрального интервала","Наименьшее значение вариационного ряда"],c:1,e:"Мода — самое частое значение. Серединное значение — это медиана."},
+ {n:3,t:5,q:"Как влияет увеличение доверительной вероятности на ширину доверительного интервала?",o:["Уменьшает ширину интервала","Не влияет на ширину","Сначала уменьшает, потом увеличивает","Увеличивает ширину интервала"],c:3,e:"За большую надёжность платим шириной: интервал расширяется."},
+ {n:4,t:0,q:"Что такое выборка?",o:["Вся генеральная совокупность","Часть объектов, отобранная из генеральной совокупности","Случайный набор данных","Экспериментальная группа испытуемых"],c:1,e:"Выборка — это часть генеральной совокупности."},
+ {n:5,t:2,q:"Какая формула используется для вычисления выборочной дисперсии?",o:["s² = Σxᵢ²/n","s² = Σnᵢ·xᵢ²/n","s² = Σ(xᵢ−x̄)²/(n−1)","s² = Σ(xᵢ−x̄)/n"],c:2,e:"Квадраты отклонений делятся на (n−1) — поправка несмещённости."},
+ {n:6,t:1,q:"Чему равна сумма всех частостей?",o:["1","1 или 0","n (число наблюдений)","R (число разрядов)"],c:0,e:"Частости — это доли, их сумма всегда = 1. Сумма частот = n."},
+ {n:7,t:2,q:"Какой параметр определяет размах распределения?",o:["Стандартное отклонение (σ)","Математическое ожидание (μ)","Медиана","Дисперсия"],c:0,ac:[0,3],amb:true,e:"Ширину/разброс задаёт σ. Дисперсия (σ²) — тоже мера разброса, поэтому вопрос спорный. Приоритет: вариант 1 (σ) — именно σ выступает параметром, задающим разброс распределения (ср. в. 16 и 35)."},
+ {n:8,t:5,q:"Что такое доверительный интервал?",o:["Диапазон значений выборки, которому доверяет исследователь","Интервал, в котором с заданной вероятностью находится параметр генеральной совокупности","Разница между макс. и мин. значением среднего","Среднее значение плюс-минус стандартное отклонение"],c:1,e:"Это диапазон, где с заданной вероятностью лежит параметр генеральной совокупности."},
+ {n:9,t:9,q:"Что показывает коэффициент детерминации?",o:["Силу линейной связи","Направление корреляционной связи","Точность прогноза регрессионной модели","Долю дисперсии, объяснённую моделью"],c:3,e:"R² = доля объяснённой дисперсии. Силу связи показывает r."},
+ {n:10,t:4,q:"Что является основным отличием распределения Стьюдента от нормального?",o:["Более острый пик","Асимметричность","Более массивные хвосты","Отсутствие моды"],c:2,e:"У t-распределения более тяжёлые (массивные) хвосты."},
+ {n:11,t:0,q:"Что такое сырые данные в статистике?",o:["Непосредственно измеренные значения показателей объектов выборки","Обработанные статистические данные","Результаты описательного анализа","Вариационные ряды и их характеристики"],c:0,e:"Сырые = первичные измерения, ещё не обработанные."},
+ {n:12,t:5,q:"Что является критерием эффективности оценки?",o:["Минимальная дисперсия оценки","Максимальное значение оценки","Минимальное значение оценки","Нулевое среднее значение"],c:0,e:"Эффективная оценка — с наименьшим разбросом (дисперсией)."},
+ {n:13,t:1,q:"Что такое репрезентативность выборки?",o:["Представление выборки с помощью презентации","Случайность отбора элементов генеральной совокупности","Объём выборки и/или генеральной совокупности","Соответствие характеристик выборки характеристикам генеральной совокупности"],c:3,e:"Репрезентативность = выборка похожа на генеральную. Случайность — лишь способ её достичь."},
+ {n:14,t:2,q:"По какой формуле вычисляется среднее арифметическое для сгруппированных данных?",o:["x̄ = Σxᵢ/n","x̄ = Σ(nᵢ·xᵢ)/n","x̄ = Σnᵢ/n","x̄ = Σxᵢ²/n"],c:1,e:"Для сгруппированных данных каждое значение умножается на свою частоту (вес)."},
+ {n:15,t:7,q:"Какие критерии используются для проверки нормальности распределения?",o:["Критерии согласия (χ² — критерий Пирсона)","t-критерий Стьюдента","Критерий Шапиро-Уилка","Критерии Колмогорова-Смирнова"],c:0,ac:[0,2,3],multi:true,e:"Нормальность проверяют χ² Пирсона, Шапиро-Уилка и Колмогорова-Смирнова. НЕ подходит только t-критерий."},
+ {n:16,t:3,q:"Как изменяется форма кривой нормального распределения при увеличении σ?",o:["Становится более острой","Не изменяется","Становится более плоской","Смещается влево"],c:2,e:"Больше σ → больше разброс → кривая площе и шире."},
+ {n:17,t:5,q:"При каком условии можно считать оценку параметра состоятельной?",o:["При увеличении объёма выборки оценка стремится к истинному значению","При малом объёме выборки","При любом объёме выборки","Только при нормальном распределении"],c:0,e:"Состоятельность: ↑n → оценка → истинное значение."},
+ {n:18,t:9,q:"Какой показатель характеризует тесноту связи?",o:["Знак коэффициента корреляции","Дисперсия выборок","Разница между средними значениями","Абсолютное значение коэффициента корреляции"],c:3,e:"Тесноту задаёт |r|. Знак — только направление связи."},
+ {n:19,t:5,q:"Что показывает стандартная ошибка среднего?",o:["Разброс индивидуальных значений генеральной совокупности","Точность оценки дисперсии","Величину возможной ошибки при замене генерального среднего выборочным","Доверительный интервал генерального среднего"],c:2,e:"Показывает, насколько выборочное среднее может «промахнуться» мимо генерального."},
+ {n:20,t:9,q:"Какой коэффициент используется при ненормальном распределении?",o:["Коэффициент Пирсона","Коэффициент детерминации","Коэффициент Спирмена","Линейный коэффициент"],c:2,e:"Для ненормальных/ранговых данных — ранговый коэффициент Спирмена."},
+ {n:21,t:9,q:"Что такое корреляционный анализ?",o:["Метод исследования ковариации данных","Метод анализа характеристик разброса значений выборки","Метод установления связи между признаками","Метод оценки параметров генеральной совокупности"],c:2,e:"Корреляционный анализ устанавливает связь между признаками."},
+ {n:22,t:9,q:"Какие методы используются для анализа связи между признаками?",o:["Парные методы","Многомерные методы","Методы группировки","Методы ранжирования"],c:0,ac:[0,1],multi:true,e:"Связь анализируют парными (2 признака) и многомерными (много признаков) методами. Группировка/ранжирование — не про связь."},
+ {n:23,t:9,q:"Какой метод используется для определения параметров регрессии?",o:["Метод плавающего среднего значения","Графический метод интерполяции","Метод ранжирования вариационного ряда","Метод наименьших квадратов"],c:3,e:"Параметры регрессии находят методом наименьших квадратов (МНК)."},
+ {n:24,t:3,q:"При каком условии коэффициенты асимметрии и эксцесса нормального распределения равны нулю?",o:["Всегда","Только при μ=0","Только при σ=1","При любом x из интервала [−1; 1]"],c:0,e:"У нормального распределения As и Ex равны нулю по определению — всегда."},
+ {n:25,t:1,q:"Что необходимо учитывать при формировании выборки?",o:["Только размер выборки и возможные выбросы","Все факторы, влияющие на результаты исследования","Только метод отбора выборочных значений","Только время исследования"],c:1,e:"Учитывают все факторы, влияющие на результат."},
+ {n:26,t:4,q:"От чего зависит форма распределения Стьюдента?",o:["От числа степеней свободы","От среднего значения","От дисперсии","От объёма генеральной совокупности"],c:0,e:"Форма t-распределения задаётся числом степеней свободы (df)."},
+ {n:27,t:9,q:"Что такое многомерный статистический анализ?",o:["Анализ одной совокупности","Парный анализ","Анализ связи между несколькими совокупностями","Корреляционный анализ"],c:2,e:"Многомерный анализ изучает связь между несколькими признаками/совокупностями."},
+ {n:28,t:0,q:"Какие данные используются в статистическом исследовании?",o:["Количественные и качественные","Только количественные","Только качественные","Только экспериментальные"],c:0,e:"Используются оба типа данных — числовые и категориальные."},
+ {n:29,t:9,q:"Что показывает диаграмма рассеяния?",o:["Точное значение коэффициента корреляции","Форму распределения выборки","Среднее значение","Характер взаимосвязи признаков"],c:3,e:"Облако точек показывает характер связи (но не точное r)."},
+ {n:30,t:8,q:"Что является преимуществом непараметрических критериев?",o:["Более точные результаты","Простая формула расчёта","Более высокая мощность оценки статистических гипотез","Не требуют проверки на нормальность"],c:3,e:"Главный плюс — не нужна нормальность. Мощность обычно даже ниже параметрических."},
+ {n:31,t:1,q:"Что такое первичная обработка экспериментальных данных?",o:["Непосредственный сбор информации","Группировка данных для возможности делать выводы","Фиксация результатов в журнале исследования","Составление итогового отчёта"],c:1,e:"Первичная обработка = упорядочивание/группировка данных. Сбор информации — отдельный предыдущий этап."},
+ {n:32,t:9,q:"Какой показатель используется для оценки линейной связи?",o:["Коэффициент корреляции Пирсона","Индекс корреляции","Коэффициент детерминации","Корреляционная плеяда"],c:0,e:"Линейную связь оценивает коэффициент Пирсона."},
+ {n:33,t:3,q:"По какой формуле определяется нормированное отклонение?",o:["u = x/n","u = x−μ","u = (x−μ)/σ","u = σ/x"],c:2,e:"Нормирование: вычитаем центр и делим на σ → u = (x−μ)/σ."},
+ {n:34,t:9,q:"Как проверить адекватность регрессионной модели?",o:["С помощью F-критерия Фишера","По коэффициенту корреляции","По среднему значению коэффициента корреляции","По дисперсии остатков"],c:0,e:"Адекватность модели проверяют F-критерием Фишера."},
+ {n:35,t:3,q:"Какие параметры входят в формулу плотности нормального распределения?",o:["Только μ","Только σ","x и π, а также параметр вариации","μ (мат. ожидание) и σ (стандартное отклонение)"],c:3,e:"«Колокол» задаётся центром μ и шириной σ."},
+ {n:36,t:8,q:"Какие критерии относятся к непараметрическим?",o:["Критерий Вилкоксона","F-критерий Фишера","t-критерий Стьюдента","Критерий Уайта"],c:0,ac:[0,3],multi:true,e:"Вилкоксона (он же Уайта) — непараметрические; Фишер и Стьюдент — параметрические. По конспекту Вилкоксона и Уайта — один и тот же критерий, поэтому отмечай оба варианта (1 и 4)."},
+ {n:37,t:2,q:"Какие характеристики определяют положение центра распределения?",o:["Среднее, медиана","Дисперсия и среднее квадратическое отклонение","Мода","Частоты и частости"],c:0,ac:[0,2],multi:true,e:"Центр определяют меры центральной тенденции: среднее с медианой (1) и мода (3) — отмечай оба. Среднее/медиана основные, мода по конспекту вспомогательная. Дисперсия/СКО — это разброс, частоты/частости — про объём."},
+ {n:38,t:6,q:"Какой критерий используется для сравнения дисперсий?",o:["t-критерий Стьюдента","F-критерий Фишера","Критерий Вилкоксона","Критерий согласия Шапиро-Уилка"],c:1,e:"Дисперсии сравнивают F-критерием Фишера."},
+ {n:39,t:3,q:"Что означает «правило трёх сигм»?",o:["Генеральное среднее лежит в пределах отклонения не более 3σ от среднего","85,5% значений лежат в интервале μ±3σ","Все значения лежат в интервале μ±3σ","99,7% значений лежат в интервале μ±3σ"],c:3,e:"В μ±3σ попадает 99,7% значений."},
+ {n:40,t:6,q:"При каком условии различия считаются статистически достоверными?",o:["Когда p > уровня значимости","Когда p < уровня значимости","При любом p","Только при p = 0"],c:1,e:"Различия достоверны при p < уровня значимости."},
+ {n:41,t:6,q:"Что необходимо проверить перед применением t-критерия?",o:["Нормальность распределения","Равенство дисперсий","Равенство средних","Равенство объёмов"],c:0,ac:[0,1],multi:true,e:"Перед t-критерием проверяют нормальность (1) и равенство дисперсий (2) — отмечай оба. Нормальность — главное условие, равенство дисперсий проверяют F-критерием, чтобы выбрать формулу t. Равенство средних — это то, что критерий сам и проверяет."},
+ {n:42,t:1,q:"Что такое частость (wᵢ)?",o:["Количество наблюдений в разряде","Сумма всех частот, делённая на объём","Доля наблюдений, попавших в разряд","Срединное значение разряда по отношению к стандартному отклонению"],c:2,e:"Частость — доля наблюдений в разряде (= nᵢ/n)."},
+ {n:43,t:0,q:"Как называется вся совокупность значений изучаемого признака?",o:["Выборочная совокупность","Статистическая совокупность","Генеральная совокупность","Экспериментальная группа"],c:2,e:"Вся совокупность значений признака — генеральная."},
+ {n:44,t:6,q:"Что показывает t-критерий Стьюдента?",o:["Различие средних значений","Различие дисперсий","Нормальность распределения","Случайность результатов проверки гипотезы согласия"],c:0,e:"t-критерий сравнивает средние значения."},
+ {n:45,t:8,q:"При каком условии можно использовать непараметрические критерии?",o:["Только при малых выборках","Только при больших выборках","При любом типе распределения","При нарушении условий применения параметрических критериев"],c:3,ac:[2,3],amb:true,e:"Непараметрику применяют при нарушении условий параметрических критериев (и при любом распределении). Приоритет: вариант 4 (при нарушении условий параметрических) — формулировка из конспекта; «при любом типе распределения» (вариант 3) по сути тоже верно."},
+ {n:46,t:8,q:"Что является основой непараметрических критериев?",o:["Сравнение рангов значений","Сравнение средних значений","Сравнение частот","Сравнение дисперсий"],c:0,e:"Основа непараметрики — сравнение рангов."},
+ {n:47,t:8,q:"Какой критерий используется для сравнения частот?",o:["t-критерий Стьюдента","Критерий χ²","Критерий Колмогорова-Смирнова","Критерий Вилкоксона"],c:1,e:"Частоты сравнивают критерием χ² (хи-квадрат)."},
+ {n:48,t:0,q:"Что такое статистический показатель?",o:["Единица измерения показателя","Статистический признак выборки","Метод исследования статистики","Количественная характеристика свойства явления"],c:3,e:"Показатель — количественная характеристика свойства явления."},
+ {n:49,t:2,q:"Что такое медиана?",o:["Значение, делящее упорядоченный ряд пополам","Наиболее часто встречающееся значение","Среднее арифметическое ряда распределения","Середина размаха ряда распределения"],c:0,e:"Медиана делит упорядоченный ряд пополам."},
+ {n:50,t:7,q:"Для чего используются критерии согласия?",o:["Для сравнения средних","Для проверки нормальности распределения","Для сравнения дисперсий","Для проверки гипотез о параметрах"],c:1,e:"Критерии согласия проверяют соответствие распределения теоретическому (нормальность)."},
+ {n:51,t:1,q:"Какой принцип обеспечивает объективность выборки?",o:["Принцип систематического отбора","Принцип типического отбора","Принцип случайного отбора","Принцип механического отбора"],c:2,e:"Объективность даёт случайный отбор."},
+ {n:52,t:6,q:"Что такое ошибка первого рода?",o:["Принятие неверной нулевой гипотезы","Ошибка вычисления критерия","Ошибка в верной альтернативной гипотезе","Отклонение верной нулевой гипотезы"],c:3,e:"Ошибка I рода — отклонение (отвержение) ВЕРНОЙ нулевой гипотезы («ложная тревога»)."},
+ {n:53,t:8,q:"Какой непараметрический критерий служит для сравнения несвязанных выборок?",o:["Критерий Вилкоксона (Уайта)","t-критерий Стьюдента","Критерий Манна-Уитни","Критерий знаков"],c:0,ac:[0,2],amb:true,e:"Приоритетный ответ по конспекту — вариант 1, критерий Вилкоксона (Уайта): именно он применяется для несвязанных (независимых) выборок. Критерий Манна-Уитни (вариант 3) — эквивалент рангового критерия и тоже засчитывается, но в конспекте не упоминается."},
+ {n:54,t:6,q:"Как влияет увеличение объёма выборки на мощность критерия?",o:["Мощность критерия уменьшается","Не влияет","Сначала уменьшается, потом возрастает","Мощность критерия возрастает"],c:3,e:"Больше данных → выше мощность критерия."},
+ {n:55,t:1,q:"Что такое статистическая группировка?",o:["Разделение совокупности на группы по существенному признаку","Упорядочение совокупности данных в ряд распределения","Подсчёт статистических итогов по группам таблиц","Построение таблиц"],c:0,e:"Группировка — деление совокупности на группы по существенному признаку."},
+ {n:56,t:3,q:"Какова вероятность попадания случайной величины в интервал μ±σ?",o:["0,9548","0,6827","0,9973","0,3829"],c:1,e:"В μ±σ попадает 0,6827 (≈68 %). Значения из таблицы правила сигм."},
+ {n:57,t:6,q:"Какие гипотезы относятся к параметрическим?",o:["Непараметрические","Основанные на нормальном распределении","Относительно параметров нормального распределения","Ранговые"],c:2,ac:[1,2],multi:true,e:"Параметрические гипотезы опираются на нормальное распределение (2) и формулируются относительно его параметров (3) — отмечай оба. Непараметрические и ранговые — наоборот."},
+ {n:58,t:6,q:"Что означает запись p < 0,05?",o:["Различия статистически значимы","Различия статистически не значимы","Результаты случайны","Ошибка измерения статистики"],c:0,e:"p < 0,05 → различия статистически значимы."},
+ {n:59,t:7,q:"Какой критерий используется для проверки нормальности распределения?",o:["Критерий Шапиро-Уилка","Критерий Вилкоксона","Колмогорова-Смирнова","t-критерий"],c:0,ac:[0,2],amb:true,e:"Нормальность проверяют Шапиро-Уилка и Колмогорова-Смирнова. Приоритет по конспекту — вариант 1 (Шапиро-Уилка): только он указан в конспекте; Колмогорова-Смирнова — тоже корректный тест нормальности, поэтому вопрос помечен спорным."},
+ {n:60,t:0,q:"Кто ввёл термин «статистика»?",o:["Герман Конринг в 1835 году","Карл Пирсон в 1897 году","Иван Кирилов в 1763 году","Готфрид Ахенваль в 1746 году"],c:3,e:"Термин «статистика» ввёл Готфрид Ахенваль (1746)."}
+];
+
+var THEORY = [
+ {s:"Генеральная совокупность — это всё, что изучаем; выборка — её часть. Совокупность объединена общим признаком. Сырые данные — первичные измерения. Данные бывают количественные и качественные.",
+  f:["Совокупность = объекты + общий признак","Генеральная = всё; выборка = часть","Сырые данные — без обработки","Данные: количественные и качественные","Показатель — количественная характеристика свойства","Термин «статистика» — Ахенваль, 1746"],
+  a:"Хочешь узнать средний рост всех первоклассников страны (генеральная совокупность). Измеряешь 500 детей (выборка). Записанные «как есть» цифры — сырые данные."},
+ {s:"Сырые данные группируют и считают частоты. Частота — сколько штук, частость — какая доля (все доли = 1). Выборка должна быть репрезентативной, это обеспечивает случайный отбор.",
+  f:["Σ частостей = 1, Σ частот = n","Частость = доля = nᵢ/n","Репрезентативность = выборка похожа на генеральную","Объективность даёт случайный отбор","Группировка = деление по существенному признаку","Учитывать все факторы при формировании выборки"],
+  a:"Корзина: 5 яблок, 3 банана, 2 груши (всего 10). Частоты 5, 3, 2; частости 0,5+0,3+0,2 = 1. Набрали вслепую (случайно) → корзина честно отражает весь сад."},
+ {s:"Центр данных описывают среднее, медиана и мода. Разброс — дисперсия и σ. Среднее чувствительно к выбросам, медиана — нет. Выборочная дисперсия делится на (n−1).",
+  f:["Центр: среднее, медиана, мода","Разброс: дисперсия (s²), СКО (σ)","Выборочная дисперсия → делим на (n−1)","Сгруппированное среднее → Σ(nᵢ·xᵢ)/n","Медиана = середина упорядоченного ряда","Мода = самое частое значение"],
+  a:"Зарплаты: 30, 30, 30, 30, 300 тыс. Мода и медиана = 30, а среднее = 84 (директор перетянул). Поэтому при выбросах медиана честнее."},
+ {s:"«Колокол» задаётся двумя числами: μ (центр) и σ (ширина). Больше σ — кривая площе. Правило трёх сигм: 99,7 % значений в μ±3σ. Нормированное отклонение u = (x−μ)/σ.",
+  f:["Нормальное распределение задают μ и σ","↑σ → кривая площе и шире","As = Ex = 0 для нормального — всегда","u = (x−μ)/σ","μ±σ→68%, μ±2σ→95%, μ±3σ→99,7%"],
+  a:"σ — как «кучность» стрелка. Маленькая σ — пули в яблочко (узкий пик). Большая σ — разлёт по мишени (широкий плоский колокол). Но 99,7 % пуль всё равно в радиусе 3σ."},
+ {s:"Распределение Стьюдента (t) — для малых выборок, похоже на нормальное, но с тяжёлыми хвостами. Форма зависит от числа степеней свободы. При больших n стремится к нормальному.",
+  f:["t-распределение — для малых выборок","Отличие от нормального — тяжёлые хвосты","Форма t зависит от степеней свободы","При больших n: t → нормальное","χ² — асимметрично, для критериев согласия"],
+  a:"Нормальное — «уверенный взрослый» (много данных). t-распределение — «осторожный новичок» с маленькой выборкой: допускает больше сюрпризов по краям (тяжёлые хвосты)."},
+ {s:"По выборке оцениваем параметры генеральной совокупности. Хорошая оценка состоятельна (↑n → истина) и эффективна (минимальная дисперсия). Доверительный интервал — где лежит истинный параметр; выше надёжность → шире интервал.",
+  f:["Состоятельность: ↑n → оценка → истина","Эффективность: минимальная дисперсия","Доверительный интервал = где лежит параметр","↑ доверительная вероятность → ↑ ширина интервала","Стандартная ошибка среднего ≠ стандартное отклонение"],
+  a:"Прогноз: «20±2°» (узко, рискованно) против «20±8°» (широко, зато точно угадаешь). Хочешь увереннее — расширяй вилку."},
+ {s:"Выдвигаем нулевую гипотезу H₀ (различий нет) и проверяем критерием. p < 0,05 → различия значимы, H₀ отвергаем. Ошибка I рода — отвергнуть верную H₀. t-критерий для средних, F — для дисперсий.",
+  f:["p < 0,05 → различия значимы","Ошибка I рода = отвергли верную H₀","Ошибка II рода = приняли ложную H₀","t-критерий → средние; F-критерий → дисперсии","↑n → ↑ мощность критерия","Параметрические критерии требуют нормальности"],
+  a:"Суд: H₀ — «невиновен (различий нет)». p<0,05 — улик хватает, осуждаем. Ошибка I рода — осудили невиновного (отвергли верную H₀)."},
+ {s:"Прежде чем применять параметрику, проверяют нормальность. Критерии согласия проверяют, согласуется ли распределение с теоретическим (нормальным): χ² Пирсона, Колмогорова-Смирнова, Шапиро-Уилка.",
+  f:["Критерии согласия → проверка вида распределения","Нормальность: χ² Пирсона, Колмогорова-Смирнова, Шапиро-Уилка","t-критерий — НЕ про нормальность","Шапиро-Уилка хорош для малых выборок"],
+  a:"Критерий согласия — «фейс-контроль на нормальность»: сверяет данные с эталоном нормального распределения. Не похожи — параметрику дальше нельзя."},
+ {s:"Когда данные не нормальны или это ранги/частоты, берут непараметрические критерии. Они основаны на рангах, не требуют нормальности. χ² — для частот, Манна-Уитни/Вилкоксона — для сравнения выборок.",
+  f:["Непараметрика — для ненормальных данных и рангов","Главный плюс: не требуют нормальности","Основа — сравнение рангов","χ² — для частот","Манна-Уитни/Вилкоксона-Уайта — для сравнения выборок","Мощность обычно ниже параметрических"],
+  a:"Параметрика — «весы» (точные числа). Непараметрика — «судья на финише»: важен только порядок прихода (ранги), а не на сколько секунд кто быстрее."},
+ {s:"Корреляция отвечает «есть ли связь» (Пирсон для линейной, Спирмен для рангов), регрессия строит формулу и прогноз. Сила связи = |r|, знак — направление. R² — доля объяснённой дисперсии. Адекватность модели — F-критерий.",
+  f:["Корреляция — есть ли связь; регрессия — формула + прогноз","Пирсон → линейная связь; Спирмен → ранги/ненормальные","Теснота = |r|; знак — направление","R² = доля объяснённой дисперсии","Параметры регрессии → МНК","Адекватность модели → F-критерий Фишера","Диаграмма рассеяния → характер связи"],
+  a:"Рост и вес. Корреляция (Пирсон): «связь сильная, r=0,8». Регрессия: формула «вес = a·рост + b» (через МНК) → прогноз. R² — насколько хорошо рост объясняет вес."}
+];
+
+var ABOUT = {
+ disc:"Основы статистики в педагогическом образовании",
+ dir:"44.03.01 «Педагогическое образование» — иностранный язык (английский), физическая культура",
+ org:"ТулГУ · Институт педагогики, физической культуры, спорта и туризма · кафедра физкультурно-оздоровительных технологий",
+ form:"Промежуточная аттестация — экзамен · 60 вопросов",
+ prot:"Протокол № 6 от 23.01.2025 · зав. кафедрой ФОТ С.А. Архипова",
+ amb:[7,45,53,59]
+};
+
+/* ===================== ДВИЖОК ===================== */
+function $(id){ return document.getElementById(id); }
+function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+function setStatus(l,r){ var a=$('st-left'),b=$('st-right'); if(a)a.textContent=l; if(b&&r!=null)b.textContent=r; }
+function scrollTop(){ try{ $('body').scrollTop=0; }catch(e){} }
+function arrEq(a,b){ if(a.length!==b.length) return false; for(var i=0;i<a.length;i++) if(a[i]!==b[i]) return false; return true; }
+
+var mem={};
+var store={
+  get:function(k){ try{ return localStorage.getItem(k); }catch(e){ return (k in mem)?mem[k]:null; } },
+  set:function(k,v){ try{ localStorage.setItem(k,v); }catch(e){ mem[k]=v; } }
+};
+function shuffle(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+
+var S={ tab:'quiz', stage:'start', order:[], pos:0, score:0, answered:false, results:[],
+        filter:'all', shuffle:false, onlyAmb:false, isReview:false, msel:[],
+        cardOrder:[], cardPos:0, cardFlip:false, theme:'light', sound:true };
+
+var AMB_COUNT=0, MULTI_LIST=[];
+for(var _i=0;_i<Q.length;_i++){ if(Q[_i].amb) AMB_COUNT++; if(Q[_i].multi) MULTI_LIST.push(Q[_i].n); }
+
+function isAccepted(q, idx){ return q.ac ? (q.ac.indexOf(idx)>=0) : (idx===q.c); }
+function ambHTML(){ return '<div class="ambnote">⚠ Спорный вопрос: формулировка допускает несколько верных трактовок — лучше свериться с ключом преподавателя.</div>'; }
+
+/* ======= Звук ======= */
+var audioCtx=null, clickBuf=null, clickEl=null, audioReady=false;
+function b64ToBytes(b64){ var bin=atob(b64); var n=bin.length; var u=new Uint8Array(n); for(var i=0;i<n;i++) u[i]=bin.charCodeAt(i); return u; }
+function initAudio(){
+  if(audioReady) return;
+  audioReady=true;
+  try{
+    var AC=window.AudioContext||window.webkitAudioContext;
+    if(AC){
+      audioCtx=new AC();
+      var bytes=b64ToBytes(CLICK_B64);
+      audioCtx.decodeAudioData(bytes.buffer.slice(0), function(buf){ clickBuf=buf; }, function(){ clickBuf=null; });
+    }
+  }catch(e){ audioCtx=null; }
+  if(!audioCtx){
+    try{ clickEl=new Audio('data:audio/mpeg;base64,'+CLICK_B64); clickEl.preload='auto'; }catch(e){ clickEl=null; }
+  }
+}
+function playClick(){
+  if(!S.sound) return;
+  if(audioCtx){
+    try{ if(audioCtx.state==='suspended') audioCtx.resume(); }catch(e){}
+    if(clickBuf){
+      try{
+        var s=audioCtx.createBufferSource(); s.buffer=clickBuf;
+        var g=audioCtx.createGain(); g.gain.value=0.45;
+        s.connect(g); g.connect(audioCtx.destination); s.start(0);
+      }catch(e){}
+      return;
+    }
+  }
+  if(clickEl){ try{ var c=clickEl.cloneNode(true); c.volume=0.45; c.play(); }catch(e){} }
+}
+function refreshSoundUI(){
+  var on=S.sound;
+  var tb=$('soundbtn'); if(tb){ tb.textContent=on?'🔊':'🔇'; tb.title=on?'Звук клика: вкл.':'Звук клика: выкл.'; }
+  var ic=$('sm-snd-ic'); if(ic) ic.textContent=on?'🔊':'🔇';
+  var tx=$('sm-snd-tx'); if(tx) tx.textContent=on?'Звук: вкл.':'Звук: выкл.';
+  var si=$('set-snd-ic'); if(si) si.textContent=on?'🔊':'🔇';
+  var sw=$('set-snd-sw'); if(sw){ sw.textContent=on?'ВКЛ':'ВЫКЛ'; sw.className='sw '+(on?'on':'off'); }
+}
+function setSound(on){ S.sound=!!on; store.set('sound', on?'on':'off'); refreshSoundUI(); }
+function toggleSound(){ setSound(!S.sound); if(S.sound) playClick(); }
+
+/* ======= Вкладки ======= */
+function switchTab(name){
+  S.tab=name;
+  var tabs=document.querySelectorAll('.tab');
+  for(var i=0;i<tabs.length;i++){
+    if(tabs[i].getAttribute('data-arg')===name) tabs[i].classList.add('active');
+    else tabs[i].classList.remove('active');
+  }
+  if(name==='quiz') renderQuiz();
+  else if(name==='theory') renderTheory();
+  else if(name==='cards') renderCardsStart();
+  else if(name==='about') renderAbout();
+  else if(name==='settings') renderSettings();
+  scrollTop();
+}
+
+/* ======= Тест ======= */
+function renderQuiz(){
+  if(S.stage==='play') return renderQuestion();
+  if(S.stage==='done') return renderResults();
+  return renderQuizStart();
+}
+function renderQuizStart(){
+  var best=store.get('best'); if(!best) best='—';
+  var opts='<option value="all">Все темы (60 вопросов)</option>';
+  for(var i=0;i<TOPICS.length;i++){
+    var cnt=0; for(var j=0;j<Q.length;j++) if(Q[j].t===i) cnt++;
+    opts+='<option value="'+i+'">'+esc(TOPICS[i])+' ('+cnt+')</option>';
+  }
+  var h=''+
+    '<h2>Тренажёр по статистике</h2>'+
+    '<div class="panel">Проверь себя по тесту промежуточной аттестации. Нажимай вариант — сразу увидишь, верно ли, и почему. В вопросах с несколькими ответами отметь все верные и нажми «Проверить».</div>'+
+    '<label class="field-row" style="flex-direction:column;align-items:stretch;gap:6px;"><span>Набор вопросов:</span><select id="f-topic">'+opts+'</select></label>'+
+    '<label class="field-row" data-act="toggle" data-arg="shuffle"><span class="check">'+(S.shuffle?'✔':'')+'</span> Перемешать вопросы</label>'+
+    '<label class="field-row" data-act="toggle" data-arg="amb"><span class="check">'+(S.onlyAmb?'✔':'')+'</span> Только спорные вопросы ('+AMB_COUNT+' шт.)</label>'+
+    '<button class="btn primary wide" data-act="start" style="margin-top:6px;">▶ Начать тест</button>'+
+    '<div class="panel silver small" style="margin-top:12px;">🏆 Лучший результат: <b>'+esc(best)+'</b></div>';
+  $('body').innerHTML=h;
+  var sel=$('f-topic');
+  if(sel){ sel.value=S.filter; sel.onchange=function(){ S.filter=this.value; }; }
+  setStatus('Готов к тесту', Q.length+' вопросов');
+}
+function buildOrder(){
+  var idx=[];
+  for(var i=0;i<Q.length;i++){
+    if(S.onlyAmb && !Q[i].amb) continue;
+    if(!S.onlyAmb && S.filter!=='all' && Q[i].t!==parseInt(S.filter,10)) continue;
+    idx.push(i);
+  }
+  if(S.shuffle) idx=shuffle(idx);
+  return idx;
+}
+function startQuiz(){
+  var sel=$('f-topic'); if(sel) S.filter=sel.value;
+  S.order=buildOrder();
+  if(S.order.length===0){ dialog('Нет вопросов','По выбранным условиям вопросов нет. Измени фильтр.',[{t:'OK',p:true}]); return; }
+  S.pos=0; S.score=0; S.results=[]; S.answered=false; S.isReview=false; S.stage='play';
+  renderQuestion();
+}
+function renderQuestion(){
+  var q=Q[S.order[S.pos]];
+  var total=S.order.length;
+  var pct=Math.round(S.pos/total*100);
+  var multi=!!q.multi;
+  S.msel=[];
+  var optsH='';
+  for(var i=0;i<q.o.length;i++){
+    if(multi){
+      optsH+='<button class="opt mopt" data-act="manswer" data-arg="'+i+'"><span class="num">'+(i+1)+')</span><span class="cbx" aria-hidden="true"></span><span>'+esc(q.o[i])+'</span><span class="mk"></span></button>';
+    }else{
+      optsH+='<button class="opt" data-act="answer" data-arg="'+i+'"><span class="num">'+(i+1)+')</span><span>'+esc(q.o[i])+'</span><span class="mk"></span></button>';
+    }
+  }
+  var tip = multi ? '<div class="multitip">☑ Несколько верных ответов — отметь все и нажми «Проверить».</div>' : '';
+  var navH = multi ? '<button class="btn primary" id="mcheck" data-act="mcheck" disabled>Проверить</button>' : '';
+  var h=''+
+    '<div class="qhead"><span class="qcount">Вопрос '+(S.pos+1)+' / '+total+'</span><span class="topictag">'+esc(TOPICS[q.t])+'</span></div>'+
+    '<div class="progress"><div class="progress-fill" style="width:'+pct+'%"></div></div>'+
+    '<div class="qtext">'+esc(q.q)+'</div>'+
+    tip+
+    '<div class="opts" id="opts">'+optsH+'</div>'+
+    '<div class="explain" id="explain"></div>'+
+    '<div class="nav-row" id="navrow">'+navH+'</div>';
+  $('body').innerHTML=h;
+  S.answered=false;
+  setStatus('Верно: '+S.score+' из '+S.pos, 'Вопрос '+(S.pos+1)+'/'+total);
+}
+
+/* --- множественный выбор --- */
+function toggleMulti(idx){
+  if(S.answered) return;
+  var p=S.msel.indexOf(idx);
+  if(p>=0) S.msel.splice(p,1); else S.msel.push(idx);
+  var opts=document.querySelectorAll('#opts .opt');
+  for(var i=0;i<opts.length;i++){
+    var oi=parseInt(opts[i].getAttribute('data-arg'),10);
+    var on=S.msel.indexOf(oi)>=0;
+    opts[i].classList.toggle('sel', on);
+    var cb=opts[i].querySelector('.cbx'); if(cb) cb.textContent=on?'✔':'';
+  }
+  var btn=$('mcheck'); if(btn) btn.disabled = S.msel.length===0;
+}
+function checkMulti(){
+  if(S.answered || S.msel.length===0) return;
+  S.answered=true;
+  var q=Q[S.order[S.pos]];
+  var sel=S.msel.slice().sort(function(a,b){return a-b;});
+  var need=q.ac.slice().sort(function(a,b){return a-b;});
+  var ok=arrEq(sel,need);
+  if(ok) S.score++;
+  S.results.push({qi:S.order[S.pos], pick:S.msel.slice(), ok:ok, multi:true});
+  var opts=document.querySelectorAll('#opts .opt');
+  for(var i=0;i<opts.length;i++){
+    var o=opts[i]; o.classList.add('locked'); o.classList.remove('sel');
+    var oi=parseInt(o.getAttribute('data-arg'),10);
+    var inNeed=q.ac.indexOf(oi)>=0, inSel=S.msel.indexOf(oi)>=0;
+    var mk=o.querySelector('.mk'); var cb=o.querySelector('.cbx');
+    if(inNeed && inSel){ o.classList.add('correct'); if(mk)mk.textContent='✓'; if(cb)cb.textContent='✔'; }
+    else if(inNeed && !inSel){ o.classList.add('correct','missed'); if(mk)mk.textContent='✓'; if(cb)cb.textContent=''; }
+    else if(!inNeed && inSel){ o.classList.add('wrong'); if(mk)mk.textContent='✗'; if(cb)cb.textContent='✔'; }
+    else { o.classList.add('dim'); if(cb)cb.textContent=''; }
+  }
+  var corrList=''; for(var k=0;k<need.length;k++){ corrList+=(corrList?'; ':'')+(need[k]+1)+') '+esc(q.o[need[k]]); }
+  var ex=$('explain');
+  var lead = ok ? '<div class="lead ok">✓ Верно!</div>' : '<div class="lead no">✗ Неверно</div>';
+  var corr = ok ? '' : '<div style="margin-bottom:4px;">Правильные ответы: <b>'+corrList+'</b></div>';
+  ex.innerHTML = lead + corr + '<div>'+esc(q.e)+'</div>' + (q.amb?ambHTML():'');
+  ex.classList.add('show');
+  var last = S.pos>=S.order.length-1;
+  $('navrow').innerHTML = '<button class="btn primary" data-act="next">'+(last?'🏁 Завершить':'Далее ▶')+'</button>';
+  setStatus('Верно: '+S.score+' из '+(S.pos+1), 'Вопрос '+(S.pos+1)+'/'+S.order.length);
+  try{ ex.scrollIntoView({behavior:'smooth', block:'nearest'}); }catch(e){}
+}
+
+/* --- одиночный выбор (обычные и спорные вопросы) --- */
+function answer(idx){
+  if(S.answered) return;
+  S.answered=true;
+  var q=Q[S.order[S.pos]];
+  var ok=isAccepted(q, idx);
+  if(ok) S.score++;
+  S.results.push({qi:S.order[S.pos], pick:idx, ok:ok});
+  var opts=document.querySelectorAll('#opts .opt');
+  for(var i=0;i<opts.length;i++){
+    opts[i].classList.add('locked');
+    var oi=parseInt(opts[i].getAttribute('data-arg'),10);
+    var mk=opts[i].querySelector('.mk');
+    if(isAccepted(q, oi)){ opts[i].classList.add('correct'); mk.textContent='✓'; }
+    else if(oi===idx){ opts[i].classList.add('wrong'); mk.textContent='✗'; }
+    else { opts[i].classList.add('dim'); }
+  }
+  var ex=$('explain');
+  var lead = ok ? '<div class="lead ok">✓ Верно!</div>' : '<div class="lead no">✗ Неверно</div>';
+  var corr = ok ? '' : '<div style="margin-bottom:4px;">Правильный ответ: <b>'+(q.c+1)+') '+esc(q.o[q.c])+'</b></div>';
+  ex.innerHTML = lead + corr + '<div>'+esc(q.e)+'</div>' + (q.amb?ambHTML():'');
+  ex.classList.add('show');
+  var last = S.pos>=S.order.length-1;
+  $('navrow').innerHTML = '<button class="btn primary" data-act="next">'+(last?'🏁 Завершить':'Далее ▶')+'</button>';
+  setStatus('Верно: '+S.score+' из '+(S.pos+1), 'Вопрос '+(S.pos+1)+'/'+S.order.length);
+  try{ ex.scrollIntoView({behavior:'smooth', block:'nearest'}); }catch(e){}
+}
+function nextQuestion(){
+  if(!S.answered) return;
+  if(S.pos>=S.order.length-1){ S.stage='done'; if(!S.isReview) saveBest(); renderResults(); scrollTop(); return; }
+  S.pos++; renderQuestion(); scrollTop();
+}
+function saveBest(){
+  var total=S.order.length;
+  var pct=Math.round(S.score/total*100);
+  var prev=store.get('bestPct');
+  if(prev==null || pct>parseInt(prev,10)){
+    store.set('bestPct', String(pct));
+    store.set('best', S.score+'/'+total+' ('+pct+'%)');
+  }
+}
+function renderResults(){
+  var total=S.order.length;
+  var pct=Math.round(S.score/total*100);
+  var grade;
+  if(pct>=90) grade='Отлично! 🎓';
+  else if(pct>=75) grade='Хорошо! 👍';
+  else if(pct>=60) grade='Удовлетворительно 📖';
+  else grade='Нужно повторить 🔁';
+  var wrong=[];
+  for(var i=0;i<S.results.length;i++){ if(!S.results[i].ok) wrong.push(S.results[i]); }
+  var reviewH='';
+  if(wrong.length===0){ reviewH='<div class="panel silver">🎉 Ни одной ошибки — блестяще!</div>'; }
+  else {
+    reviewH='<div class="sec-l">Разбор ошибок ('+wrong.length+')</div>';
+    for(var k=0;k<wrong.length;k++){
+      var r=wrong[k], q=Q[r.qi], yourStr, corrStr;
+      if(r.multi){
+        if(r.pick && r.pick.length){ var ps=r.pick.slice().sort(function(a,b){return a-b;}); yourStr=''; for(var a=0;a<ps.length;a++) yourStr+=(yourStr?'; ':'')+(ps[a]+1)+') '+esc(q.o[ps[a]]); }
+        else yourStr='(ничего не выбрано)';
+        var nd=q.ac.slice().sort(function(a,b){return a-b;}); corrStr=''; for(var b2=0;b2<nd.length;b2++) corrStr+=(corrStr?'; ':'')+(nd[b2]+1)+') '+esc(q.o[nd[b2]]);
+      }else{
+        yourStr=(r.pick+1)+') '+esc(q.o[r.pick]);
+        corrStr=(q.c+1)+') '+esc(q.o[q.c]);
+      }
+      reviewH+='<div class="review-item">'+
+        '<div class="rq">'+q.n+'. '+esc(q.q)+(r.multi?' <span class="multichip">неск. ответов</span>':'')+'</div>'+
+        '<div class="ra">Ваш ответ: <span class="x">'+yourStr+'</span></div>'+
+        '<div class="ra">Правильно: <span class="v">'+corrStr+'</span></div>'+
+        '<div class="re">'+esc(q.e)+'</div>'+ (q.amb?ambHTML():'') +
+      '</div>';
+    }
+  }
+  var h=''+
+    '<h2>Результат</h2>'+
+    '<div class="panel">'+
+      '<div class="score-big"><span class="score-num">'+S.score+'</span> <span class="score-pct">/ '+total+' ('+pct+'%)</span></div>'+
+      '<div class="grade">'+grade+'</div>'+
+      '<div class="progress"><div class="progress-fill" style="width:'+pct+'%"></div></div>'+
+    '</div>'+
+    '<div class="btn-row" style="margin-bottom:12px;">'+
+      '<button class="btn primary" data-act="restart">🔁 Заново</button>'+
+      (wrong.length? '<button class="btn" data-act="retrywrong">📝 Повторить ошибки</button>' : '')+
+      '<button class="btn" data-act="tab" data-arg="theory">📚 К темам</button>'+
+    '</div>'+
+    reviewH;
+  $('body').innerHTML=h;
+  setStatus('Готово: '+S.score+'/'+total+' ('+pct+'%)', 'Тест завершён');
+}
+function retryWrong(){
+  var idx=[];
+  for(var i=0;i<S.results.length;i++){ if(!S.results[i].ok) idx.push(S.results[i].qi); }
+  if(idx.length===0) return;
+  if(S.shuffle) idx=shuffle(idx);
+  S.order=idx; S.pos=0; S.score=0; S.results=[]; S.answered=false; S.isReview=true; S.stage='play';
+  renderQuestion(); scrollTop();
+}
+function restartQuiz(){ S.stage='start'; renderQuizStart(); scrollTop(); }
+
+/* ======= Темы ======= */
+function renderTheory(){
+  var h='<h2>Конспекты по темам</h2><div class="small muted" style="margin-bottom:10px;">Нажми на тему, чтобы раскрыть.</div>';
+  for(var i=0;i<TOPICS.length;i++){
+    var t=THEORY[i];
+    var facts=''; for(var k=0;k<t.f.length;k++) facts+='<li>'+esc(t.f[k])+'</li>';
+    h+='<div class="acc-item">'+
+        '<button class="acc-head" data-act="acc" data-arg="'+i+'"><span class="tnum">'+(i+1)+'</span><span>'+esc(TOPICS[i])+'</span><span class="arr" id="arr-'+i+'">▼</span></button>'+
+        '<div class="acc-body" id="acc-'+i+'">'+
+          '<div class="sec-l">За 30 секунд</div><p>'+esc(t.s)+'</p>'+
+          '<div class="sec-l">Запомнить</div><ul>'+facts+'</ul>'+
+          '<div class="sec-l">Аналогия</div><div class="analogy">'+esc(t.a)+'</div>'+
+        '</div>'+
+      '</div>';
+  }
+  $('body').innerHTML=h;
+  setStatus('Темы — 10 конспектов', 'Справочник');
+}
+function toggleAcc(i){
+  var b=$('acc-'+i), ar=$('arr-'+i);
+  var open=b.classList.toggle('show');
+  if(ar) ar.textContent=open?'▲':'▼';
+}
+
+/* ======= Карточки ======= */
+function renderCardsStart(){
+  if(S.cardOrder.length===0){ var idx=[]; for(var i=0;i<Q.length;i++) idx.push(i); S.cardOrder=idx; }
+  S.cardFlip=false; renderCard();
+}
+function renderCard(){
+  var q=Q[S.cardOrder[S.cardPos]];
+  var total=S.cardOrder.length;
+  var ansLine;
+  if(q.multi){ var nd=q.ac.slice().sort(function(a,b){return a-b;}); var s=''; for(var a=0;a<nd.length;a++) s+=(s?'; ':'')+(nd[a]+1)+') '+esc(q.o[nd[a]]); ansLine='Ответы: <span class="cans">'+s+'</span>'; }
+  else ansLine='Ответ: <span class="cans">'+(q.c+1)+') '+esc(q.o[q.c])+'</span>';
+  var inner;
+  if(S.cardFlip){
+    inner='<div class="ctop"><span>Карточка '+(S.cardPos+1)+' / '+total+'</span><span>'+esc(TOPICS[q.t])+'</span></div>'+
+      '<div class="cq" style="flex:0 0 auto;">'+esc(q.q)+'</div>'+
+      '<div class="ca">'+ansLine+'</div>'+
+      '<div class="ce">'+esc(q.e)+'</div>'+ (q.amb?ambHTML():'') +
+      '<button class="btn wide" data-act="flip" style="margin-top:auto;">🔄 Скрыть ответ</button>';
+  } else {
+    inner='<div class="ctop"><span>Карточка '+(S.cardPos+1)+' / '+total+'</span><span>'+esc(TOPICS[q.t])+'</span></div>'+
+      '<div class="cq">'+esc(q.q)+'</div>'+
+      '<button class="btn primary wide" data-act="flip">🔄 Показать ответ</button>';
+  }
+  var h='<h2>Карточки</h2><div class="card">'+inner+'</div>'+
+    '<div class="nav-row">'+
+      '<button class="btn" data-act="cardprev"'+(S.cardPos===0?' disabled':'')+'>◀ Назад</button>'+
+      '<button class="btn" data-act="cardshuffle">🔀 Перемешать</button>'+
+      '<button class="btn primary" data-act="cardnext"'+(S.cardPos>=total-1?' disabled':'')+'>Далее ▶</button>'+
+    '</div>';
+  $('body').innerHTML=h;
+  setStatus('Карточка '+(S.cardPos+1)+'/'+total, 'Карточки');
+}
+function flipCard(){ S.cardFlip=!S.cardFlip; renderCard(); }
+function cardNext(){ if(S.cardPos<S.cardOrder.length-1){ S.cardPos++; S.cardFlip=false; renderCard(); scrollTop(); } }
+function cardPrev(){ if(S.cardPos>0){ S.cardPos--; S.cardFlip=false; renderCard(); scrollTop(); } }
+function cardShuffleFn(){ S.cardOrder=shuffle(S.cardOrder); S.cardPos=0; S.cardFlip=false; renderCard(); scrollTop(); }
+
+/* ======= О тесте ======= */
+function renderAbout(){
+  var chips=''; for(var i=0;i<ABOUT.amb.length;i++) chips+='<span class="sigchip">№'+ABOUT.amb[i]+'</span>';
+  var mchips=''; for(var j=0;j<MULTI_LIST.length;j++) mchips+='<span class="multichip">№'+MULTI_LIST[j]+'</span>';
+  var h=''+
+    '<h2>О тесте</h2>'+
+    '<div class="panel">'+
+      '<div class="about-row"><b>Дисциплина</b>'+esc(ABOUT.disc)+'</div>'+
+      '<div class="about-row"><b>Направление</b>'+esc(ABOUT.dir)+'</div>'+
+      '<div class="about-row"><b>Кафедра</b>'+esc(ABOUT.org)+'</div>'+
+      '<div class="about-row"><b>Формат</b>'+esc(ABOUT.form)+'</div>'+
+      '<div class="about-row" style="margin-bottom:0;"><b>Утверждено</b>'+esc(ABOUT.prot)+'</div>'+
+    '</div>'+
+    '<div class="panel silver">'+
+      '<div class="sec-l" style="margin-top:0;">Вопросы с несколькими ответами</div>'+
+      '<div class="small">Здесь нужно отметить <b>все</b> верные варианты — иначе ответ не засчитается:</div>'+
+      '<div class="siglist">'+mchips+'</div>'+
+    '</div>'+
+    '<div class="panel silver">'+
+      '<div class="sec-l" style="margin-top:0;">Спорные вопросы</div>'+
+      '<div class="small">Формулировка допускает несколько трактовок — засчитывается любой из верных вариантов. На экзамене лучше свериться с ключом преподавателя:</div>'+
+      '<div class="siglist">'+chips+'</div>'+
+    '</div>'+
+    '<div class="panel small">Ответы выверены по конспекту лекций кафедры. Тренажёр работает офлайн — сохрани файл и открывай на телефоне без интернета.</div>'+
+    '<div class="heart">Сделано с заботой для подготовки к экзамену ♡</div>';
+  $('body').innerHTML=h;
+  setStatus('О тесте', 'Информация');
+}
+
+/* ======= Настройки / Темы ======= */
+var THEMES = [
+  {id:'light', emoji:'🪟', name:"Классика '98", desc:'Бирюзовый рабочий стол и серебристые окна — как в оригинале.'},
+  {id:'dark',  emoji:'🌙', name:'Тёмная',        desc:'Тёмно-серый ретро-интерфейс — мягче для глаз вечером.'},
+  {id:'pride', emoji:'🏳️‍🌈', name:'Тёмная прайд', desc:'Тёмная основа с флагом прогрессивного прайда на заголовке и прогресс-баре.'}
+];
+function themeName(id){ for(var i=0;i<THEMES.length;i++) if(THEMES[i].id===id) return THEMES[i].name; return THEMES[0].name; }
+function applyTheme(t){
+  if(t!=='dark' && t!=='pride') t='light';
+  S.theme=t;
+  if(t==='light') document.documentElement.removeAttribute('data-theme');
+  else document.documentElement.setAttribute('data-theme', t);
+  store.set('theme', t);
+  var tc = t==='dark' ? '#141414' : t==='pride' ? '#0f0f12' : '#008080';
+  var m=document.querySelector('meta[name="theme-color"]'); if(m) m.setAttribute('content', tc);
+}
+function setTheme(t){ applyTheme(t); renderSettings(); }
+function renderSettings(){
+  var cur=S.theme||'light';
+  var rows='';
+  for(var i=0;i<THEMES.length;i++){
+    var th=THEMES[i], on=(th.id===cur);
+    rows+='<button class="theme-opt'+(on?' sel':'')+'" data-act="theme" data-arg="'+th.id+'">'+
+        '<span class="radio">'+(on?'●':'')+'</span>'+
+        '<span class="theme-ic">'+th.emoji+'</span>'+
+        '<span class="theme-meta"><span class="theme-name">'+esc(th.name)+'</span><span class="theme-desc">'+esc(th.desc)+'</span></span>'+
+        '<span class="theme-prev tp-'+th.id+'" aria-hidden="true"></span>'+
+      '</button>';
+  }
+  var sndOn=S.sound;
+  var h=''+
+    '<h2>Настройки</h2>'+
+    '<div class="sec-l" style="margin-top:0;">Звук</div>'+
+    '<button class="set-toggle" data-act="sound">'+
+      '<span class="si" id="set-snd-ic">'+(sndOn?'🔊':'🔇')+'</span>'+
+      '<span class="sm"><b>Звук клика мышью</b><span>Щелчок при нажатии. Также переключается на панели задач.</span></span>'+
+      '<span class="sw '+(sndOn?'on':'off')+'" id="set-snd-sw">'+(sndOn?'ВКЛ':'ВЫКЛ')+'</span>'+
+    '</button>'+
+    '<div class="sec-l">Тема оформления</div>'+
+    '<div class="theme-list">'+rows+'</div>'+
+    '<div class="panel silver small" style="margin-top:12px;">Тема и звук хранятся в этом браузере. На другом устройстве выбери заново.</div>';
+  $('body').innerHTML=h;
+  setStatus('Тема: '+themeName(cur), 'Настройки');
+}
+
+/* ======= Диалог ======= */
+function dialog(title, body, buttons){
+  $('dlg-title').textContent=title;
+  $('dlg-body').innerHTML=body;
+  var foot=$('dlg-foot'); foot.innerHTML='';
+  for(var i=0;i<buttons.length;i++){
+    (function(b){
+      var btn=document.createElement('button');
+      btn.className='btn'+(b.p?' primary':'');
+      btn.textContent=b.t;
+      btn.onclick=function(){ closeDialog(); if(b.cb) b.cb(); };
+      foot.appendChild(btn);
+    })(buttons[i]);
+  }
+  $('overlay').classList.add('show');
+}
+function closeDialog(){ $('overlay').classList.remove('show'); }
+
+/* ======= Окно / панель задач ======= */
+var winHidden=false;
+function setActiveWin(active){
+  var tb=$('titlebar'); if(tb) tb.classList.toggle('active', active);
+}
+function updateTaskbtn(){
+  var b=$('taskbtn'); if(!b) return;
+  if(winHidden){ b.classList.add('min'); setActiveWin(false); }
+  else { b.classList.remove('min'); setActiveWin(true); }
+}
+function hideWindow(){ winHidden=true; $('win').style.display='none'; updateTaskbtn(); }
+function showWindow(){ winHidden=false; $('win').style.display='flex'; updateTaskbtn(); }
+function toggleMinRestore(){ if(winHidden) showWindow(); else hideWindow(); }
+function winClose(){ dialog("Статистика '98","Свернуть тренажёр? Открыть снова можно кнопкой на панели задач или через меню «Пуск».",[{t:'Свернуть',p:true,cb:hideWindow},{t:'Отмена'}]); }
+function menuFile(){
+  dialog('Файл','Выбери действие:',[
+    {t:'Новый тест',p:true,cb:function(){ switchTab('quiz'); S.stage='start'; renderQuizStart(); }},
+    {t:'Сбросить рекорд',cb:function(){ store.set('best','—'); store.set('bestPct','0'); if(S.tab==='quiz'&&S.stage==='start') renderQuizStart(); }},
+    {t:'Отмена'}
+  ]);
+}
+function menuView(){ var order=['quiz','theory','cards','about','settings']; var i=order.indexOf(S.tab); switchTab(order[(i+1)%order.length]); }
+
+/* ======= Меню «Пуск» ======= */
+function openStartMenu(){ $('startmenu').classList.add('show'); $('startbtn').classList.add('open'); }
+function closeStartMenu(){ $('startmenu').classList.remove('show'); $('startbtn').classList.remove('open'); }
+function toggleStartMenu(){ if($('startmenu').classList.contains('show')) closeStartMenu(); else openStartMenu(); }
+function startMenuAction(arg){
+  closeStartMenu();
+  if(winHidden && arg!=='sound') showWindow();
+  if(arg==='new'){ switchTab('quiz'); S.stage='start'; renderQuizStart(); }
+  else if(arg==='theory') switchTab('theory');
+  else if(arg==='cards') switchTab('cards');
+  else if(arg==='settings') switchTab('settings');
+  else if(arg==='about') switchTab('about');
+  else if(arg==='sound') toggleSound();
+}
+
+/* ======= Менеджер окна (ПК/планшет): перетаскивание, размер, разворот ======= */
+var DESKTOP_MIN=760;
+var winGeo=null, isMax=false, preMax=null;
+function isDesktop(){ return window.innerWidth>=DESKTOP_MIN; }
+function tbPx(){ var t=$('taskbar'); return t? t.offsetHeight : 30; }
+function clampPos(g){
+  var vw=window.innerWidth, vh=window.innerHeight, tb=tbPx();
+  g.left=Math.max(4, Math.min(g.left, vw-g.width-4));
+  g.top =Math.max(4, Math.min(g.top,  vh-tb-g.height-4));
+  if(g.left<4) g.left=4; if(g.top<4) g.top=4;
+  return g;
+}
+function clampSize(g){
+  var vw=window.innerWidth, vh=window.innerHeight, tb=tbPx();
+  var maxW=Math.max(320, vw-g.left-4), maxH=Math.max(340, vh-tb-g.top-4);
+  g.width =Math.max(320, Math.min(g.width,  maxW));
+  g.height=Math.max(340, Math.min(g.height, maxH));
+  return g;
+}
+function clampAll(g){ clampSize(g); clampPos(g); clampSize(g); return g; }
+function applyGeo(){ if(isMax) return; var w=$('win'); w.style.left=winGeo.left+'px'; w.style.top=winGeo.top+'px'; w.style.width=winGeo.width+'px'; w.style.height=winGeo.height+'px'; }
+function maximizeApply(){ var w=$('win'), vw=window.innerWidth, vh=window.innerHeight, tb=tbPx(); w.style.left='0px'; w.style.top='0px'; w.style.width=vw+'px'; w.style.height=(vh-tb)+'px'; }
+function defaultGeo(){
+  var vw=window.innerWidth, vh=window.innerHeight, tb=tbPx();
+  var width=Math.min(600, vw-40), height=Math.min(720, vh-tb-40);
+  var left=Math.round((vw-width)/2), top=Math.max(8, Math.round((vh-tb-height)/2));
+  return clampAll({left:left,top:top,width:width,height:height});
+}
+function loadGeo(){ try{ var s=store.get('wingeo'); if(s){ var g=JSON.parse(s); if(g&&g.width&&g.height) return clampAll(g); } }catch(e){} return defaultGeo(); }
+function saveGeo(){ if(!isMax && winGeo){ try{ store.set('wingeo', JSON.stringify(winGeo)); }catch(e){} } }
+function enterDesktop(){ document.body.classList.add('dmode'); $('btn-max').classList.remove('hidden'); winGeo=loadGeo(); isMax=false; $('win').classList.remove('maximized'); $('btn-max').textContent='□'; applyGeo(); }
+function exitDesktop(){ document.body.classList.remove('dmode'); $('btn-max').classList.add('hidden'); isMax=false; $('win').classList.remove('maximized'); var w=$('win'); w.style.left=w.style.top=w.style.width=w.style.height=''; }
+function applyMode(){
+  if(isDesktop()){
+    if(!document.body.classList.contains('dmode')) enterDesktop();
+    else if(isMax) maximizeApply();
+    else { winGeo=clampAll(winGeo); applyGeo(); }
+  } else if(document.body.classList.contains('dmode')) exitDesktop();
+}
+function winMax(){
+  if(!isDesktop()) return;
+  if(winHidden) showWindow();
+  if(isMax){ isMax=false; $('win').classList.remove('maximized'); $('btn-max').textContent='□'; if(preMax) winGeo=clampAll(preMax); applyGeo(); }
+  else { preMax={left:winGeo.left,top:winGeo.top,width:winGeo.width,height:winGeo.height}; isMax=true; $('win').classList.add('maximized'); $('btn-max').textContent='❐'; maximizeApply(); }
+}
+
+var drag=null, rez=null;
+var tbar=$('titlebar'), grip=$('grip');
+tbar.addEventListener('pointerdown', function(e){
+  if(!document.body.classList.contains('dmode') || isMax) return;
+  if(e.target.closest('.winbtn')) return;
+  if(e.pointerType==='mouse' && e.button!==0) return;
+  drag={ id:e.pointerId, sx:e.clientX, sy:e.clientY, ol:winGeo.left, ot:winGeo.top };
+  try{ tbar.setPointerCapture(e.pointerId); }catch(_){}
+  document.body.classList.add('dragging'); e.preventDefault();
+});
+tbar.addEventListener('pointermove', function(e){
+  if(!drag || e.pointerId!==drag.id) return;
+  winGeo.left=drag.ol+(e.clientX-drag.sx); winGeo.top=drag.ot+(e.clientY-drag.sy);
+  clampPos(winGeo); applyGeo();
+});
+function endDrag(e){ if(drag && (!e || e.pointerId===drag.id)){ drag=null; document.body.classList.remove('dragging'); saveGeo(); } }
+tbar.addEventListener('pointerup', endDrag); tbar.addEventListener('pointercancel', endDrag);
+
+grip.addEventListener('pointerdown', function(e){
+  if(!document.body.classList.contains('dmode') || isMax) return;
+  rez={ id:e.pointerId, sx:e.clientX, sy:e.clientY, ow:winGeo.width, oh:winGeo.height };
+  try{ grip.setPointerCapture(e.pointerId); }catch(_){}
+  document.body.classList.add('dragging'); e.preventDefault(); e.stopPropagation();
+});
+grip.addEventListener('pointermove', function(e){
+  if(!rez || e.pointerId!==rez.id) return;
+  winGeo.width=rez.ow+(e.clientX-rez.sx); winGeo.height=rez.oh+(e.clientY-rez.sy);
+  clampSize(winGeo); applyGeo();
+});
+function endRez(e){ if(rez && (!e || e.pointerId===rez.id)){ rez=null; document.body.classList.remove('dragging'); saveGeo(); } }
+grip.addEventListener('pointerup', endRez); grip.addEventListener('pointercancel', endRez);
+
+/* ======= Часы ======= */
+function tick(){ var d=new Date(), h=d.getHours(), m=d.getMinutes(); var c=$('clock'); if(c) c.textContent=(h<10?'0':'')+h+':'+(m<10?'0':'')+m; }
+
+/* ======= Звук на нажатие ======= */
+document.addEventListener('pointerdown', function(e){
+  initAudio();
+  if(!S.sound) return;
+  var t=e.target.closest ? e.target.closest('button,select,[data-act]') : null;
+  if(t) playClick();
+}, true);
+
+/* ======= Закрытие меню «Пуск» по клику вне его ======= */
+document.addEventListener('click', function(e){
+  var sm=$('startmenu');
+  if(sm && sm.classList.contains('show')){
+    if(!e.target.closest('#startmenu') && !e.target.closest('#startbtn')) closeStartMenu();
+  }
+});
+
+/* ======= Делегирование кликов ======= */
+document.addEventListener('click', function(e){
+  var t=e.target.closest ? e.target.closest('[data-act]') : null;
+  if(!t) return;
+  var act=t.getAttribute('data-act');
+  var arg=t.getAttribute('data-arg');
+  switch(act){
+    case 'tab': switchTab(arg); break;
+    case 'toggle':
+      if(arg==='shuffle') S.shuffle=!S.shuffle;
+      else if(arg==='amb') S.onlyAmb=!S.onlyAmb;
+      renderQuizStart(); break;
+    case 'start': startQuiz(); break;
+    case 'answer': answer(parseInt(arg,10)); break;
+    case 'manswer': toggleMulti(parseInt(arg,10)); break;
+    case 'mcheck': checkMulti(); break;
+    case 'next': nextQuestion(); break;
+    case 'restart': restartQuiz(); break;
+    case 'retrywrong': retryWrong(); break;
+    case 'acc': toggleAcc(parseInt(arg,10)); break;
+    case 'theme': setTheme(arg); break;
+    case 'flip': flipCard(); break;
+    case 'cardnext': cardNext(); break;
+    case 'cardprev': cardPrev(); break;
+    case 'cardshuffle': cardShuffleFn(); break;
+    case 'winmin': hideWindow(); break;
+    case 'winmax': winMax(); break;
+    case 'winclose': winClose(); break;
+    case 'task-btn': toggleMinRestore(); break;
+    case 'sound': toggleSound(); break;
+    case 'start-menu': toggleStartMenu(); break;
+    case 'sm': startMenuAction(arg); break;
+    case 'menu-file': menuFile(); break;
+    case 'menu-view': menuView(); break;
+  }
+});
+
+/* ======= Старт ======= */
+if(!store.get('ui_v2')){ store.set('theme','light'); store.set('ui_v2','1'); }   /* вернуть «Классику '98» как тему по умолчанию */
+applyTheme(store.get('theme') || 'light');
+setSound(store.get('sound')!=='off');
+applyMode();
+updateTaskbtn();
+tick(); setInterval(tick, 1000);
+switchTab('quiz');
+window.addEventListener('resize', applyMode);
+window.addEventListener('orientationchange', function(){ setTimeout(applyMode, 250); });
+</script>
+</body>
+</html>
